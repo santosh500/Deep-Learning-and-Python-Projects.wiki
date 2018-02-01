@@ -29,16 +29,16 @@
 <p><b>Problem 4-WordLists: Input and Output</b> his image shows how the how two lists of words show all the same and different words.</p>
 <br>
 <h3>Implementation</h3>
-<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab1/Documentation/images/code1.PNG"/>
-<p><b>Producing the display for the Course Selection page</b> This code snippet shows that javascript that alters the html elements by using the getElementById for the HTML tags. This is executed by a <a> link in HTML based on input.</p>
-<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab1/Documentation/images/code2.PNG"/>
-<p><b>Producing the display for the Course Registration Page</b> This code snippet shows that javascript that alters the html elements by using the getElementById for the HTML tags for Course Registration Page. This is executed by a button in HTML based on input.</p>
+<img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab1/Documentation/images/code1.PNG"/>
+<p><b>Producing Special Libraries of Python code</b> This code snippet shows an example of using a special library re to generate the special characters search for Problem 1.</p>
+<img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab1/Documentation/images/code2.PNG"/>
+<p><b>Producing General Python code</b> This code snippet shows the general code that is created for python using variables and functions.</p>
 <br>
 <h3>Deployment</h3>
-<p>The code was executed in Webstorm to create the code. The code was then added to Github and committed. The code was then pushed to my Github account. The code was in the Source folder, and the images and documentation was in the Documentation folder.</p>
+<p>The code was executed in PyCharm to create the code. The code was then added to Github and committed. The code was then pushed to my Github account. The code was in the Source folder, and the images and documentation was in the Documentation folder.</p>
 <br>
 <h3>Limitations</h3>
-<p>I feel if jQuery or AngularJS was used it would have allowed some of the features to be more dynamic. Other than that, it was good.</p>
+<p>None. All the optimum features were utilized in this lab.</p>
 <br>
 <h3>References</h3>
-<p><b>W3Schools: </b>I referred to W3 Schools for help and references to complete my lab.</p>
+<p><b>StackOverflow: </b>I referred to StackOverflow for help and references to complete my lab. Particulary for the special character libray re, in which the link is <a href="https://stackoverflow.com/questions/2525327/regex-for-a-za-z0-9-with-dashes-allowed-in-between-but-not-at-the-start-or-e">https://stackoverflow.com/questions/2525327/regex-for-a-za-z0-9-with-dashes-allowed-in-between-but-not-at-the-start-or-e</a></p>
