@@ -45,5 +45,6 @@
 <li><a href="https://github.com/santosh500/APL_PythonDL_2018/tree/master/Lab1/Source/PythonFiles">Source Code</a></li>
 <li><a href="https://github.com/santosh500/APL_PythonDL_2018/tree/master/Lab1/Documentation/images">Documentation</a></li>
 </ul>
+<br>
 <h3>References</h3>
 <p><b>StackOverflow: </b>I referred to StackOverflow for help and references to complete my lab. Particulary for the special character libray re, in which the link is <a href="https://stackoverflow.com/questions/2525327/regex-for-a-za-z0-9-with-dashes-allowed-in-between-but-not-at-the-start-or-e">https://stackoverflow.com/questions/2525327/regex-for-a-za-z0-9-with-dashes-allowed-in-between-but-not-at-the-start-or-e</a></p>
