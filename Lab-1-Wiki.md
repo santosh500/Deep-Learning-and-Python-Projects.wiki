@@ -26,7 +26,7 @@
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab1/Documentation/images/photo3.PNG"/>
 <p><b>Problem 3-Number List: Input and Output</b> This image shows how the how a sample list of numbers gives all the possible triple tuples that equal to 0. As a result, it shows all the possible combinations of (3,-2,-1).</p>
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab1/Documentation/images/photo4.PNG"/>
-<p><b>Problem 4-WordLists: Input and Output</b> his image shows how the how two lists of words show all the same and different words.</p>
+<p><b>Problem 4-WordLists: Input and Output</b> This image shows how the how two lists of words show all the same and different words.</p>
 <br>
 <h3>Implementation</h3>
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab1/Documentation/images/code1.PNG"/>
