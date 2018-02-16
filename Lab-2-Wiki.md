@@ -5,20 +5,23 @@
 <p>by Paul Charles</p>
 <br>
 <h3>Objective</h3>
-<p>Create python scripts that demonstrate knowledge of basic python skills.</p>
+<p>Utilize numpy, object-oriented programming, and dictionaries within Python</p>
 <br>
 <h3>Features</h3>
 <ul>
-<li>Give a password and make sure it has lowercase, uppercase letters, 6-16 letters, special character, and a number</li>
-<li>Give a sentence and give middle words, longest word, and reverse words.</li>
-<li>Give list of numbers and find all triplet combinations that are equal to sum of 0.</li>
-<li>Give two lists of words and find similar and different words in both lists.</li>
+<li>Find books based on price within a price range.</li>
+<li>Take a list and of contacts and change the number, name, and email using dictionaries.</li>
+<li>Create a library system for a school in which the student has to check out a selection of books that are added to the library from the librarian.</li>
+<li>Find the most common number in a number list that is randomly generated</li>
 </ul>
 <br>
 <h3>Configuration</h3>
 <ul>
 <li>Python</li>
 <li>Python Library re</li>
+<li>PyCharm</li>
+<li>Python Library numpy</li>
+<li>Python Library random</li>
 </ul>
 <br>
 <h3>Demo (Input/Output)</h3>
