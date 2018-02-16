@@ -40,7 +40,26 @@
 
 <br>
 <h3>Implementation</h3>
-<img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab1/Documentation/images/code1.PNG"/>
+<code>import numpy as np
+a = np.random.rand(15)
+
+b=[]
+for i in a:
+    b.append(int(round(20*i)))
+
+#Gives input values
+print('Input Values: ')
+for i in b:
+    print(i)
+
+mydict = {}
+for i in b:
+    if i in mydict:
+        val = mydict.get(i,"none")
+        mydict[i]=val+1
+    else:
+        mydict[i]=1
+</code>
 <p><b>Producing Special Libraries of Python code</b> This code snippet shows an example of using a special library re to generate the special characters search for Problem 1.</p>
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab1/Documentation/images/code2.PNG"/>
 <p><b>Producing General Python code</b> This code snippet shows the general code that is created for python using variables and functions.</p>
