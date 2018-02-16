@@ -60,21 +60,54 @@ for i in b:
     else:
         mydict[i]=1
 </code>
-<p><b>Producing Special Libraries of Python code</b> This code snippet shows an example of using a special library re to generate the special characters search for Problem 1.</p>
-<img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab1/Documentation/images/code2.PNG"/>
-<p><b>Producing General Python code</b> This code snippet shows the general code that is created for python using variables and functions.</p>
+<p><b>Numpy library</b> This is a code snippet showing how numpy is used to produce random integers.</p>
+<code>
+#Book class for library system
+class Book():
+    def __init__(self):
+        self.name = 'Default Title'
+        self.pages = 100
+        self.author = 'Default Author'
+#Book Novel and inherited classes
+class Novel(Book):
+    def __init__(self):
+        super(Book, self).__init__()
+        self.genre = 'Drama'
+        self.hero = 'Hero'
+        self.villan = 'Villain'
+        self.plot = 'The hero wins'
+</code>
+<p><b>Objected oriented programming</b> This is a code snippet showing how object-oriented programming works.</p>
+<code>
+#Gives input values
+print('Input Values: ')
+for i in b:
+    print(i)
+
+mydict = {}
+for i in b:
+    if i in mydict:
+        val = mydict.get(i,"none")
+        mydict[i]=val+1
+    else:
+        mydict[i]=1
+</code>
+<p><b>Dictionary use</b> This code snippet shows how the dictionary is used.</p>
 <br>
 <h3>Deployment</h3>
 <p>The code was executed in PyCharm to create the code. The code was then added to Github and committed. The code was then pushed to my Github account. The code was in the Source folder, and the images and documentation was in the Documentation folder.</p>
 <br>
 <h3>Limitations</h3>
-<p>None. All the optimum features were utilized in this lab.</p>
+<ul>
+<li>Better libraries available</li>
+<li>Harder to utilize classes compared to other OOP languages, like Java-especially for encapsulation</li>
+</ul>
 <br>
 <h3>Links</h3>
 <ul>
-<li><a href="https://github.com/santosh500/APL_PythonDL_2018/tree/master/Lab1/Source/PythonFiles">Source Code</a></li>
-<li><a href="https://github.com/santosh500/APL_PythonDL_2018/tree/master/Lab1/Documentation/images">Documentation</a></li>
+<li><a href="https://github.com/santosh500/APL_PythonDL_2018/tree/master/Lab2/Source/">Source Code</a></li>
+<li><a href="https://github.com/santosh500/APL_PythonDL_2018/tree/master/Lab2/Documentation/img">Documentation</a></li>
 </ul>
 <br>
 <h3>References</h3>
-<p><b>StackOverflow: </b>I referred to StackOverflow for help and references to complete my lab. Particulary for the special character libray re, in which the link is <a href="https://stackoverflow.com/questions/2525327/regex-for-a-za-z0-9-with-dashes-allowed-in-between-but-not-at-the-start-or-e">https://stackoverflow.com/questions/2525327/regex-for-a-za-z0-9-with-dashes-allowed-in-between-but-not-at-the-start-or-e</a></p>
+<p><b>StackOverflow: </b>I referred to StackOverflow for help and references to complete my lab. Particulary for dictionaries, numpy, and class (OOP) usage. </p>
