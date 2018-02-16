@@ -25,14 +25,19 @@
 </ul>
 <br>
 <h3>Demo (Input/Output)</h3>
-<img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab1/Documentation/images/photo1.PNG"/>
-<p><b>Problem 1-Password: Input and Output</b> This image shows how the user is continued to be prompted until they give a password with the necessary requirements. This shows the input and output for that criteria.</p>
-<img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab1/Documentation/images/photo2.PNG"/>
-<p><b>Problem 2-Sentence: Input and Output</b> This image shows how the user inputs a sentence and it shows the longest word, middle word, and reverse words.</p>
-<img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab1/Documentation/images/photo3.PNG"/>
-<p><b>Problem 3-Number List: Input and Output</b> This image shows how the how a sample list of numbers gives all the possible triple tuples that equal to 0. As a result, it shows all the possible combinations of (3,-2,-1).</p>
-<img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab1/Documentation/images/photo4.PNG"/>
-<p><b>Problem 4-WordLists: Input and Output</b> This image shows how the how two lists of words show all the same and different words.</p>
+<img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab2/Documentation/img/Problem1.PNG"/>
+<p><b>Problem 1-Price Range</b> This image shows how the user inputting the value for minimum price and maximum price. Then the output will give the books that are within the price range.</p>
+<img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab2/Documentation/images/Problem2a.PNG"/>
+<p><b>Problem 2a-User obtains Contact by Name: Input and Output</b> This shows the user finding the contact based on the Name.</p>
+<img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab2/Documentation/images/Problem2b.PNG"/>
+<p><b>Problem 2b-User obtains Contact by Number: Input and Output</b> This shows the user finding the contact based on the Number of the contact.</p>
+<img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab2/Documentation/images/Problem2c.PNG"/>
+<p><b>Problem 2c-User edits Contact: Input and Output</b> This shows the user editing the contact based on the Name, can also edit by number and email.</p>
+<img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab2/Documentation/images/Problem3.PNG"/>
+<p><b>Problem 3-Library System: Input and Output</b> This shows the Library which is based on a librarian and a student, which are inherited form a Person class. Then there are books available to check out, the librarian adds the book to the shelf. The books are of two types: Nonfiction and Novel, which are inherited from Book class. The librarian adds the books to the shelf and the student checks them out. The librarian tells the student which book(s) they checked out.</p>
+<img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab2/Documentation/images/Problem4.PNG"/>
+<p><b>Problem 4-Display most common number using numpy: Input and Output</b> This shows a random list being generated as input. A dictionary then sorts the numbers based on frequency, and then displays the most common number.</p>
+
 <br>
 <h3>Implementation</h3>
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab1/Documentation/images/code1.PNG"/>
