@@ -29,14 +29,16 @@
 <p><b>Problem 1-LDA</b> This image shows how the LDA results for NASDAQ Composite (^IXIC Yahoo Finance).</p>
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab3/Documentation/Problem2a.PNG"/>
 <p><b>Problem 2-This shows the accuracy of the RBF Error and the Linear Error. As can be seen, there are one errors out of all the data. Therefore it is highly accurate. The actual data used was the Iris dataset that was provided in sklearn.</p>
+<p><b>Problem 2 exaplanation: </b> In order to increase accuracy, the best way is to utilize a higher kernal difference.
+ This can give better results. Although it may slow down efficiency, it can give a more valid and accuate result. Although both models gave the same results. I would say RBF is better because it gives more options to change and alter.</p>
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab3/Documentation/Problem3a.PNG"/>
 <p><b>Problem 3: Output</b> This shows the Bigrams, the top 5 bigrams, and the concatenated sentences of the bigrams. The input file that was used was created with beatifulsoup from the IC7 from </p>
-<img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab2/Documentation/img/Problem2c.PNG"/>
-<p><b>Problem 2c-User edits Contact: Input and Output</b> This shows the user editing the contact based on the Name, can also edit by number and email.</p>
-<img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab2/Documentation/img/Problem3.PNG"/>
-<p><b>Problem 3-Library System: Input and Output</b> This shows the Library which is based on a librarian and a student, which are inherited form a Person class. Then there are books available to check out, the librarian adds the book to the shelf. The books are of two types: Nonfiction and Novel, which are inherited from Book class. The librarian adds the books to the shelf and the student checks them out. The librarian tells the student which book(s) they checked out.</p>
-<img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab2/Documentation/img/Problem4.PNG"/>
-<p><b>Problem 4-Display most common number using numpy: Input and Output</b> This shows a random list being generated as input. A dictionary then sorts the numbers based on frequency, and then displays the most common number.</p>
+<img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab3/Documentation/Problem4a.PNG"/>
+<p><b>Problem 4a-Output of KMeans when K=50</b> This shows result when K=50. As a result the accuracy is 94%.</p>
+<img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab3/Documentation/Problem4b.PNG"/>
+<p><b>Problem 4b-Output of KMeans when K=1: </b> This shows result when K=1. As a result the accuracy is 100%.</p>
+<p><b>Problem 4 exaplanation: </b>The larger K creates more random features and that allows for their to be a lower accuracy. When K=1 it creates less variation and less clusteres to be created when the units find the nearest-neighbors.
+ As a result, it gives a high accuracy. </p>
 
 <br>
 <h3>Implementation</h3>
