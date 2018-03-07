@@ -29,7 +29,7 @@
 <p><b>Problem 1-LDA</b> This image shows how the LDA results for NASDAQ Composite (^IXIC Yahoo Finance).</p>
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab3/Documentation/Problem2a.PNG"/>
 <p><b>Problem 2-This shows the accuracy of the RBF Error and the Linear Error. As can be seen, there are one errors out of all the data. Therefore it is highly accurate. The actual data used was the Iris dataset that was provided in sklearn.</p>
-<p><b>Problem 2 exaplanation: </b> In order to increase accuracy, the best way is to utilize a higher kernal difference.
+<p><b>Problem 2 explanation: </b> In order to increase accuracy, the best way is to utilize a higher kernal difference.
  This can give better results. Although it may slow down efficiency, it can give a more valid and accuate result. Although both models gave the same results. I would say RBF is better because it gives more options to change and alter.</p>
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab3/Documentation/Problem3a.PNG"/>
 <p><b>Problem 3: Output</b> This shows the Bigrams, the top 5 bigrams, and the concatenated sentences of the bigrams. The input file that was used was created with beatifulsoup from the IC7 from </p>
@@ -37,31 +37,11 @@
 <p><b>Problem 4a-Output of KMeans when K=50</b> This shows result when K=50. As a result the accuracy is 94%.</p>
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab3/Documentation/Problem4b.PNG"/>
 <p><b>Problem 4b-Output of KMeans when K=1: </b> This shows result when K=1. As a result the accuracy is 100%.</p>
-<p><b>Problem 4 exaplanation: </b>The larger K creates more random features and that allows for their to be a lower accuracy. When K=1 it creates less variation and less clusteres to be created when the units find the nearest-neighbors.
+<p><b>Problem 4 explanation: </b>The larger K creates more random features and that allows for their to be a lower accuracy. When K=1 it creates less variation and less clusteres to be created when the units find the nearest-neighbors.
  As a result, it gives a high accuracy. </p>
 
 <br>
 <h3>Implementation</h3>
-<code>import numpy as np
-a = np.random.rand(15)
-
-b=[]
-for i in a:
-    b.append(int(round(20*i)))
-
-#Gives input values
-print('Input Values: ')
-for i in b:
-    print(i)
-
-mydict = {}
-for i in b:
-    if i in mydict:
-        val = mydict.get(i,"none")
-        mydict[i]=val+1
-    else:
-        mydict[i]=1
-</code>
 <p><b>Problem 2: RBF Documentation</b> This is a code snippet showing how Sklearn and SVC are used to dor RBF.</p>
 <code>
 #RBF and SVC
