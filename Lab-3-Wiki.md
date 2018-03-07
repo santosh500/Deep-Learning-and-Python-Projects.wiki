@@ -34,10 +34,10 @@
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab3/Documentation/Problem3a.PNG"/>
 <p><b>Problem 3: Output</b> This shows the Bigrams, the top 5 bigrams, and the concatenated sentences of the bigrams. The input file that was used was created with beatifulsoup from the IC7 from </p>
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab3/Documentation/Problem4a.PNG"/>
-<p><b>Problem 4a-Output of KMeans when K=50</b> This shows result when K=50. As a result the accuracy is 94%.</p>
+<p><b>Problem 4a-Output of KMeans when K=50</b> This shows result when K=50. As a result the accuracy is 94%. I used the code from Lecture 6 Source Code to complete this problem.(see References)</p>
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab3/Documentation/Problem4b.PNG"/>
-<p><b>Problem 4b-Output of KMeans when K=1: </b> This shows result when K=1. As a result the accuracy is 100%.</p>
-<p><b>Problem 4 Review Explanation: </b>The larger K creates more random features and that allows for their to be a lower accuracy. When K=1 it creates less variation and less clusteres to be created when the units find the nearest-neighbors.
+<p><b>Problem 4b-Output of KMeans when K=1: </b> This shows result when K=1. As a result the accuracy is 100%. I used the code from Lecture 6 Source Code to complete this problem.(see References)</p>
+<p><b>Problem 4 Review Explanation: </b>After analyzing this problem with the Lecture 6 KNN code, the larger K creates more random features and that allows for their to be a lower accuracy. When K=1 it creates less variation and less clusteres to be created when the units find the nearest-neighbors.
  As a result, it gives a high accuracy. </p>
 
 <br>
