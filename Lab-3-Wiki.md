@@ -62,55 +62,57 @@ for i in b:
     else:
         mydict[i]=1
 </code>
-<p><b>Numpy library</b> This is a code snippet showing how numpy is used to produce random integers.</p>
+<p><b>Problem 2: RBF Documentation</b> This is a code snippet showing how Sklearn and SVC are used to dor RBF.</p>
 <code>
-#Book class for library system
-class Book():
-    def __init__(self):
-        self.name = 'Default Title'
-        self.pages = 100
-        self.author = 'Default Author'
-#Book Novel and inherited classes
-class Novel(Book):
-    def __init__(self):
-        super(Book, self).__init__()
-        self.genre = 'Drama'
-        self.hero = 'Hero'
-        self.villan = 'Villain'
-        self.plot = 'The hero wins'
+#RBF and SVC
+rbf = SVC()
+rbf.fit(Features_train, Labels_train)
+SVC(C=1.0, cache_size=200, class_weight=None, coef0=0.0,
+    decision_function_shape='ovr', degree=3, gamma='auto', kernel='rbf',
+    max_iter=-1, probability=False, random_state=None, shrinking=True,
+    tol=0.001, verbose=False)
 </code>
-<p><b>Objected oriented programming</b> This is a code snippet showing how object-oriented programming works.</p>
+<p><b>Problem 3: Lemmatization</b> This is a code snippet showing how lemmatization worked with sklearn.</p>
 <code>
-#Gives input values
-print('Input Values: ')
-for i in b:
-    print(i)
-
-mydict = {}
-for i in b:
-    if i in mydict:
-        val = mydict.get(i,"none")
-        mydict[i]=val+1
+# lemmitazation
+lemEngine=WordNetLemmatizer()
+lemArray=[]
+for word in tokens:
+    if (lemEngine.lemmatize(word, 'n')) != word:
+        lemArray.append(lemEngine.lemmatize(word,'n'))
+    elif lemEngine.lemmatize(word, 'v') != word:
+        lemArray.append(lemEngine.lemmatize(word, 'v'))
     else:
-        mydict[i]=1
+        lemArray.append(word)
+for i in lemArray:
+    output.write(i)
+    output.write('\n')
 </code>
-<p><b>Dictionary use</b> This code snippet shows how the dictionary is used.</p>
 <br>
 <h3>Deployment</h3>
-<p>The code was executed in PyCharm to create the code. The code was then added to Github and committed. The code was then pushed to my Github account. The code was in the Source folder, and the images and documentation was in the Documentation folder.</p>
+<p>The code was in PyCharm as well as Sklearn and Scikit to create the code. I then added my code to Github and committed. I pushed my code to Github account. My code is in the Source folder. My documentation and images are located in the Documentation folder.</p>
 <br>
 <h3>Limitations</h3>
 <ul>
-<li>Better libraries available</li>
-<li>Harder to utilize classes compared to other OOP languages, like Java-especially for encapsulation</li>
+<li>Libraries had a lot of limitations because of separate features for like lemmatizationa and tokenization.</li>
+<li>Hard to utilize plotting. It would be easier to implement plotting in more efficient ways.</li>
 </ul>
 <br>
 <h3>Links</h3>
 <ul>
-<li><a href="https://github.com/santosh500/APL_PythonDL_2018/tree/master/Lab2/Source/">Source Code</a></li>
-<li><a href="https://github.com/santosh500/APL_PythonDL_2018/tree/master/Lab2/Documentation/img">Documentation</a></li>
+<li><a href="https://github.com/santosh500/APL_PythonDL_2018/tree/master/Lab3/Source/">Source Code</a></li>
+<li><a href="https://github.com/santosh500/APL_PythonDL_2018/tree/master/Lab3/Documentation/img">Documentation</a></li>
 </ul>
 <br>
 <h3>References</h3>
-<p><b>StackOverflow: </b>I referred to StackOverflow for help and references to complete my lab. Particulary for dictionaries, numpy, and class (OOP) usage. </p>
-<p><b>Source for Python: </b>I refereed to this document in order to do Problem 3. This was assigned in IC7. <a href="https://en.wikipedia.org/wiki/Python_(programming_language)">https://en.wikipedia.org/wiki/Python_(programming_language)</a><p>
+<p><b>StackOverflow: </b>I referred to StackOverflow for help and references to complete my lab. This includes for reading files and other logic. </p>
+<p><b>Source for Python Problem 3: </b>I referred to this document in order to do Problem 3. This was assigned in IC7. <a href="https://en.wikipedia.org/wiki/Python_(programming_language)">https://en.wikipedia.org/wiki/Python_(programming_language)</a><p>
+<p><b>Sklearn and SVC: </b>I referred to this documentation in order to do Sklearn and SVC as well as many of the features for this lab. <a href="http://scikit-learn.org/stable/documentation.html
+">http://scikit-learn.org/stable/documentation.html
+</a><p>
+<p><b>Lecture 6 Source Code: </b>I referred to Lecture 6 Source code in order to find out the KNearestNeighbours analysis in Problem 4.
+Python_SourceCode_lesson6\Python_SourceCode_lesson6\WithoutCrossvalidation\KNearestNeighbours
+<p>
+
+
+
