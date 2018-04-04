@@ -120,12 +120,11 @@ GDOptimizer =tf.train.GradientDescentOptimizer(learning_rate=learningRate).minim
 <br>
 <h3>References</h3>
 <p><b>Tensorflow Documentation: </b>I referred to Tensorflow Documentation to assist in doing the project. <a href="https://www.tensorflow.org/programmers_guide/">https://www.tensorflow.org/programmers_guide/</a><p>
-<p><b>Sklearn and SVC: </b>I referred to this documentation in order to do Sklearn and SVC as well as many of the features for this lab. <a href="http://scikit-learn.org/stable/documentation.html
-">http://scikit-learn.org/stable/documentation.html
+<p><b>Standford University Notes and Tutorial for Logistic Regression: </b>I referred to this documentation in order to do many of the features for this lab. I used the same template and similar procedures.<a href="https://web.stanford.edu/class/cs20si/2017/lectures/notes_03.pdf
+">https://web.stanford.edu/class/cs20si/2017/lectures/notes_03.pdf
 </a><p>
-<p><b>Lecture 6 Source Code: </b>I referred to Lecture 6 Source code in order to find out the KNearestNeighbours analysis in Problem 4.
-Python_SourceCode_lesson6\Python_SourceCode_lesson6\WithoutCrossvalidation\KNearestNeighbours
+<p><b>Multinomial Logistic Regression with Tensorflow: </b>I referred to this YouTube video in order to do many of the features for this lab. I used the same template and similar procedures. It had good ideas on incorporating the hyperparameter for loss.<a href="https://www.youtube.com/watch?v=2JiXktBn_2M&t=462s
+">https://www.youtube.com/watch?v=2JiXktBn_2M&t=462s
+</a><p>
+<p><b>Lecture 8 Source Code: </b>I referred to Lecture 8 Source code for linear regression in order to find out a structured procedure.
 <p>
-<p><b>Sklearn and SVC for Problem 2: </b>I referred to this documentation in order to do Sklearn and SVC for Problem 2 as well as many of the features for this lab. <a href="http://scikit-learn.org/stable/modules/generated/sklearn.svm.SVC.html
-">http://scikit-learn.org/stable/modules/generated/sklearn.svm.SVC.html
-</a><p>
