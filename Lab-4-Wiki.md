@@ -100,50 +100,26 @@ GDOptimizer =tf.train.GradientDescentOptimizer(learning_rate=learningRate).minim
 <br>
 <h3>Dataset</h3>
 <p>This dataset was obtained from the location: <a href="http://yann.lecun.com/exdb/mnist/">http://yann.lecun.com/exdb/mnist/</a>. This was from National Institute of Standards and Technology. This dataset has a training set of 60,000 training samples, and a test set of 10,000 samples. The dataset is available for Data science and machine learning studets and can be imported from the Tensorflow library. The dataset is composed of numerical digits from 0-9, which are handwritten by different individuals. There are labels that correspond to the actual digits for the written ones. As a result, this is an excellent dataset that can be used for machine learning.</p>
-<code>
-#RBF and SVC
-rbf = SVC()
-rbf.fit(Features_train, Labels_train)
-SVC(C=1.0, cache_size=200, class_weight=None, coef0=0.0,
-    decision_function_shape='ovr', degree=3, gamma='auto', kernel='rbf',
-    max_iter=-1, probability=False, random_state=None, shrinking=True,
-    tol=0.001, verbose=False)
-</code>
-<p><b>Problem 3: Lemmatization</b> This is a code snippet showing how lemmatization worked with sklearn.</p>
-<code>
-# lemmitazation
-lemEngine=WordNetLemmatizer()
-lemArray=[]
-for word in tokens:
-    if (lemEngine.lemmatize(word, 'n')) != word:
-        lemArray.append(lemEngine.lemmatize(word,'n'))
-    elif lemEngine.lemmatize(word, 'v') != word:
-        lemArray.append(lemEngine.lemmatize(word, 'v'))
-    else:
-        lemArray.append(word)
-for i in lemArray:
-    output.write(i)
-    output.write('\n')
-</code>
+</br>
 <br>
-<h3>Deployment</h3>
-<p>The code was in PyCharm as well as Sklearn and Scikit to create the code. I then added my code to Github and committed. I pushed my code to Github account. My code is in the Source folder. My documentation and images are located in the Documentation folder.</p>
-<br>
-<h3>Limitations</h3>
+<h3>Parameters</h3>
 <ul>
-<li>Libraries had a lot of limitations because of separate features for like lemmatizationa and tokenization.</li>
-<li>Hard to utilize plotting. It would be easier to implement plotting in more efficient ways.</li>
+<li><b>Learning Rate: </b>This shows the depth of each step in the gradient descent optimizer. Larger rates mean it will be quicker but could be inaccurate. Smaller rates mean it will be slower, but will definitely find the minimum curve.</li>
+<li><b>Hyper Parameter: </b>This is a scalar for the regulation loss.</li>
+<li><b>Horizontal/Vertical Pixels: </b>This is the value of 28 because each image form the datset is 28x28 pixels.</li>
+<li><b>Label Parameters: </b>This is a constant value of 10 because the number of digts are 10, which are the possible labels.</li>
 </ul>
-<br>
+</br>
+
+
 <h3>Links</h3>
 <ul>
-<li><a href="https://github.com/santosh500/APL_PythonDL_2018/tree/master/Lab3/Source/">Source Code</a></li>
-<li><a href="https://github.com/santosh500/APL_PythonDL_2018/tree/master/Lab3/Documentation/img">Documentation</a></li>
+<li><a href="https://github.com/santosh500/APL_PythonDL_2018/tree/master/Lab4/Source/">Source Code</a></li>
+<li><a href="https://github.com/santosh500/APL_PythonDL_2018/tree/master/Lab4/Documentation">Documentation</a></li>
 </ul>
 <br>
 <h3>References</h3>
-<p><b>StackOverflow: </b>I referred to StackOverflow for help and references to complete my lab. This includes for reading files and other logic. </p>
-<p><b>Source for Python Problem 3: </b>I referred to this document in order to do Problem 3. This was assigned in IC7. <a href="https://en.wikipedia.org/wiki/Python_(programming_language)">https://en.wikipedia.org/wiki/Python_(programming_language)</a><p>
+<p><b>Tensorflow Documentation: </b>I referred to Tensorflow Documentation to assist in doing the project. <a href="https://www.tensorflow.org/programmers_guide/">https://www.tensorflow.org/programmers_guide/</a><p>
 <p><b>Sklearn and SVC: </b>I referred to this documentation in order to do Sklearn and SVC as well as many of the features for this lab. <a href="http://scikit-learn.org/stable/documentation.html
 ">http://scikit-learn.org/stable/documentation.html
 </a><p>
