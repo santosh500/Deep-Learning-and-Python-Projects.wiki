@@ -8,17 +8,26 @@
 <p>This lab deals with working with Tensorflow. This was the first project dealing wiith it. In this project, the goal was was to observe and create a Logistic regression model with a new dataset (MNIST). The optimizer, loss function was modeled based on the data and was implemented to create the logistic regression model. These values were then tested to predict the accuracy. After changing the hyperparameter, which is associated with the loss, similar results were then analyzed. I calculated the A number of online references were utilized in order to successfully complete this project. They can be noted in the references section.</p>
 <br>
 <h3>Objective</h3>
-<p>Utilize intermediate level </p>
-<br>
-<h3>Features</h3>
 <ul>
-<li>Use Logistic Regression as a classification algorithm.</li>
-<li>Implement Support Vector Machine Classification.</li>
-<li>Lemmatization and Bigrams</li>
-<li>K Nearest Neighbors Research</li>
+<li>Learn Tensorflow and the intermediate features of it</li>
+<li>Learn Tensorboard and the basic features of it</li>
+<li>Learn more indepth factors of Logistic Regression</li>
 </ul>
 <br>
-<h3>Configuration</h3>
+<h3>Approaches/Methods</h3>
+<ul>
+<li>Utilize intermediate level of Tensorflow</li>
+<li>Use a descent gradient optmizier to construct the model</li>
+<li>Use placeholder, variables, and session from Tensorflow</li>
+<li>Use Tensorboard to visualize the output</li>
+<li>First step was to obtain the dataset, which was MNIST (tensorflow input_data)</li>
+<li>Second step was to setup the parameters and libraries</li>
+<li>numpy, tensorflow, and tensorflow input data was utilized</li>
+<li>Create optimizer with the session</li>
+<li>Validate the accuracy with both hyperparameter of 0.01 and 0.50</li>
+</ul> 
+<br>
+<h3>Workflow</h3>
 <ul>
 <li>Set up nltk library and import</li>
 <li>Set up Python library scikit-learn</li>
@@ -27,7 +36,15 @@
 <li>Python Library sklearn</li>
 </ul>
 <br>
-<h3>Demo (Input/Output)</h3>
+<h3>Workflow</h3>
+<code>
+#Parameters
+learningRate = 0.01
+hyperParameter = 0.01
+horizontalPixels = 28
+verticalPixels=28
+labelVariations = 10
+</code>
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab3/Documentation/Problem1a.PNG"/>
 <p><b>Problem 1-LDA</b> This image shows how the LDA results for NASDAQ Composite (^IXIC Yahoo Finance).</p>
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab3/Documentation/Problem2a.PNG"/>
