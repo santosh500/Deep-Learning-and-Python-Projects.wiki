@@ -90,16 +90,16 @@ GDOptimizer =tf.train.GradientDescentOptimizer(learning_rate=learningRate).minim
 
 
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab4/Documentation/ResultsHP0.01.PNG"/>
-<p><b>Hyper Parameter = 0.01</b> This image shows the results when the hyper parameter was 0.01.</p>
+<p><b>Hyper Parameter = 0.01</b> This image shows the results when the hyper parameter was 0.01, which is near 0.89</p>
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab4/Documentation/ResultsHP0.50.PNG"/>
-<p><b>Hyper Parameter = 0.50</b> This image shows the results when the hyper parameter was 0.50.</p>
+<p><b>Hyper Parameter = 0.50</b> This image shows the results when the hyper parameter was 0.50, which rounds down to 0.82 </p>
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab4/Documentation/TensorboardPhoto1.PNG"/>
 <p><b>Tensorboard View</b> This image shows the Tensorboard result.</p>
 
 
 <br>
-<h3>Implementation</h3>
-<p><b>Problem 2: RBF Documentation</b> This is a code snippet showing how Sklearn and SVC are used to dor RBF.</p>
+<h3>Dataset</h3>
+<p>This dataset was obtained from the location: <a href="http://yann.lecun.com/exdb/mnist/">http://yann.lecun.com/exdb/mnist/</a>. This was from National Institute of Standards and Technology. This dataset has a training set of 60,000 training samples, and a test set of 10,000 samples. The dataset is available for Data science and machine learning studets and can be imported from the Tensorflow library. The dataset is composed of numerical digits from 0-9, which are handwritten by different individuals. There are labels that correspond to the actual digits for the written ones. As a result, this is an excellent dataset that can be used for machine learning.</p>
 <code>
 #RBF and SVC
 rbf = SVC()
