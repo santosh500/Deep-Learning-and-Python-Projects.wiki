@@ -28,15 +28,6 @@
 </ul> 
 <br>
 <h3>Workflow</h3>
-<ul>
-<li>Set up nltk library and import</li>
-<li>Set up Python library scikit-learn</li>
-<li>Set up matplot lib (Python library)</li>
-<li>Use KNearest neighbors code in the Use-Case from Lecture 6</li>
-<li>Python Library sklearn</li>
-</ul>
-<br>
-<h3>Workflow</h3>
 <code>
 #Parameters
 learningRate = 0.01
@@ -45,6 +36,59 @@ horizontalPixels = 28
 verticalPixels=28
 labelVariations = 10
 </code>
+<p><b>Parameters</b> This code shows the parameters, which was the first part of the workflow.</p>
+<code>
+# Placeholders and Variables
+X = tf.placeholder(tf.float32, [50, horizontalPixels*verticalPixels])
+Y = tf.placeholder(tf.float32, [50, labelVariations])
+weight = tf.Variable(tf.random_normal(shape=[horizontalPixels*verticalPixels, labelVariations], stddev=0.01))
+bias = tf.Variable(tf.zeros([1, labelVariations]))
+</code>
+<p><b>Placeholders and Variables</b> This code shows the placeholders and variables, which was the second part of the workflow.</p>
+<code>
+#Logistic Regression and Loss Functions
+logisticRegression = tf.matmul(X, weight) + bias
+generalLoss = tf.reduce_mean(tf.nn.softmax_cross_entropy_with_logits_v2(logits=logisticRegression, labels=Y))
+regulationLoss = tf.nn.l2_loss(weight)
+totalLoss= (hyperParameter * regulationLoss) + generalLoss
+</code>
+<p><b>Logistic Regressiona and Loss functions</b> This code defines the logistric regression model withich ontains the weight and bias. It also contains the loss functions, which was the third part of the workflow.</p>
+<code>
+# Gradient Descent Optimizer
+GDOptimizer =tf.train.GradientDescentOptimizer(learning_rate=learningRate).minimize(totalLoss)
+</code>
+<p><b>Gradient Descent Optimizer</b> Utilizes learning rate to minimize total loss.</p>
+<code>
+#Find model for optimizer
+    session.run(tf.global_variables_initializer())
+    writer = tf.summary.FileWriter('./graphs/logisticRegressionDLLab', session.graph)
+    #Number of epochs (50)
+    for i in range(50):
+        #Number of batches (50)
+        for _ in range(50):
+            #Divides into Xset and Yset for each batch
+            Xset, Yset = dataset.train.next_batch(50)
+            # Divides into Xset and Yset for each batch
+            session.run([GDOptimizer, generalLoss], feed_dict={X: Xset, Y: Yset})
+    writer.close()
+</code>
+<p><b>Create model</b> This code creates the model. Tensorboard features are noted in teh code ("FileWriter")</p>
+<code>
+#Find Accuracy
+    accuratePredictions = 0
+    for i in range(200):
+        Xset, Yset = dataset.test.next_batch(50)
+        nullVal, loss_batch, logits_batch = session.run([GDOptimizer, totalLoss, logisticRegression], feed_dict={X: Xset, Y:Yset})
+        predictions = tf.nn.softmax(logits_batch)
+        totalCorrect = tf.equal(tf.argmax(predictions, 1), tf.argmax(Yset, 1))
+        accuracy = tf.reduce_sum(tf.cast(totalCorrect, tf.float32))
+        accuratePredictions += session.run(accuracy)
+    print( "Correct Predictions Rate {0}".format(accuratePredictions / 10000))
+</code>
+<p><b>Find accuracy</b> This code finds the accuracy of the model.</p>
+
+
+
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab3/Documentation/Problem1a.PNG"/>
 <p><b>Problem 1-LDA</b> This image shows how the LDA results for NASDAQ Composite (^IXIC Yahoo Finance).</p>
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab3/Documentation/Problem2a.PNG"/>
