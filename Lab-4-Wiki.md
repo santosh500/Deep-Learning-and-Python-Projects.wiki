@@ -5,7 +5,7 @@
 <p>by Paul Charles</p>
 <br>
 <h3>Introduction</h3>
-<p>This lab deals with working with Tensorflow. This was the first project dealing with it. In this project, the goal was to observe and create a Logistic regression model with a new dataset (MNIST). The optimizer, loss function was modeled based on the data and was implemented to create the logistic regression model. These values were then tested to predict the accuracy. After changing the hyperparameter, which is associated with the loss, similar results were then analyzed. I calculated the A number of online references were utilized in order to successfully complete this project. They can be noted in the references section.</p>
+<p>This lab deals with working with Tensorflow. This was the first project dealing with it. In this project, the goal was to observe and create a Logistic regression model with a new dataset (MNIST). The optimizer and loss function were modeled based on the data and was implemented to create the logistic regression model. These values were then tested to predict the accuracy. After changing the hyperparameter, which is associated with the loss, similar results were then analyzed. I calculated the number of online references which were utilized in order to successfully complete this project. They can be noted in the references section.</p>
 <br>
 <h3>Objective</h3>
 <ul>
@@ -114,23 +114,23 @@ GDOptimizer =tf.train.GradientDescentOptimizer(learning_rate=learningRate).minim
 </br>
 <h3>Evaluation & Discussion</h3>
 <ul>
-<p>This project deals with optimizing the function by using a learning rate of 0.01 and a hyperParameter of 0.1. The method in which this is executed is that each image (28x28) pixels will be used as placeholder (X). In the same way the labels, which are 10 options for each digit from 0-9, will be used as a placeholder Y. Weight, which is how important each image is, is a variable and is based on the size of each image and the variation of the 10 labels. The bias, which signals the tendency of the model, is give by the size of the labels. The regression function is given as: </p>
+<p>This project deals with optimizing the function by using a learning rate of 0.01 and a hyperParameter of 0.1. The method in which this is executed is that each image (28x28) pixels will be used as placeholder (X). In the same way the labels, which are 10 options for each digit from 0-9, will be used as a placeholder Y. Weight, which is how important each image is, is a variable and is based on the size of each image and the variation of the 10 labels. The bias, which signals the tendency of the model, is given by the size of the labels. The regression function is given as </p>
 <br>
 <h5>Y = X*weight + bias.</h5> 
 <br>
 <p>
-The total loss is composed of the hyperParameter, regulation loss, which is dependent on weight), and the general loss, which is calculating with the softmax cross entropy, which is a way to find the distance similar to Euclidean distance difference. The equation is given below:
+The total loss is composed of the hyperParameter, regulation loss, which is dependent on weight, and the general loss, which is calculated with the softmax cross entropy, which is a way to find the distance similar to Euclidean distance difference.  The equation is given below:
 </p>
 <br>
 <h5>totalLoss= (hyperParameter * regulationLoss) + generalLoss</h5> 
 <br>
 <p>
-The gradient descent optimizer is used to find the optimized model by factoring the minimum loss. The learning rate was 0.01, which is small. We keep it small because thought it might take longer to find the minima, it will accurately calculate it. For calculating it, it uses fifty epochs to feed the optimizer given the total loss. This is then tested by feeding random sets in batch size and finding the accuracy.
+The gradient descent optimizer is used to find the optimized model by factoring the minimum loss. The learning rate was 0.01, which is small. We keep it small because though it might take longer to find the minima, it will accurately calculate it. For calculating it, it uses fifty epochs to feed the optimizer given the total loss. This is then tested by feeding random sets in batch size and finding the accuracy.
 </p>
 <br>
 <h3>Conclusion</h3>
 <p>
-The main results noted was that when the hyperparameter was 0.01, it gave a better predictions rate of 0.8883. When it was a higher hyperparameter of 0.5, it gave a lower prediction rate of 0.8214. The explanation of this is because the higher hyperparameter gives a higher total loss. Therefore, it gives a worse prediction rate. Therefore, that explains the results and that makes sense from a logical perspective. 
+The main results noted was that when the hyperparameter was 0.01, it gave a better predictions rate of 0.8883. When it was a higher hyperparameter of 0.5, it gave a lower prediction rate of 0.8214. The explanation of this is because the higher hyperparameter gives a higher total loss. Therefore, it gives a worse prediction rate. Therefore, that explains the results and that makes sense from a logical perspective.
 </p>
 <h3>Links</h3>
 <ul>
