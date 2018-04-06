@@ -108,9 +108,18 @@ GDOptimizer =tf.train.GradientDescentOptimizer(learning_rate=learningRate).minim
 <li><b>Hyper Parameter: </b>This is a scalar for the regulation loss.</li>
 <li><b>Horizontal/Vertical Pixels: </b>This is the value of 28 because each image form the datset is 28x28 pixels.</li>
 <li><b>Label Parameters: </b>This is a constant value of 10 because the number of digts are 10, which are the possible labels.</li>
+<li><b>Loss: </b>This is how well the function performs at predicting outputs. It chagnes with the optimizer and is adjusted with optimization.</li>
+<li><b>Gradient Descent Optimizer (GDOptimizer): </b>This to find the lowest point or minima to create the best optimizer but lowering the loss to a minimum.</li>
 </ul>
 </br>
-
+<h3>Evaluation & Discussion</h3>
+<ul>
+<p>This project deals with optimizing the funciton by using a learning rate of 0.01 and a hyperParameter of 0.1. The method in which this is executed is that each image (28x28) pixels will be used as placeholder (X). In the same way the labels, which are 10 options for each digit from 0-9, will be used as a placeholder Y. Weight, which is how important each image is, is a variable and is based on teh size of each image and the variation of the 10 labels. The bias, which signals the tendency of the model, is give by the size of the labels. The regression fucntion is given as: </p>
+<br>
+<h5>Y = X*weight + bias.</h5> 
+<br>
+</ul>
+<br>
 
 <h3>Links</h3>
 <ul>
@@ -126,5 +135,8 @@ GDOptimizer =tf.train.GradientDescentOptimizer(learning_rate=learningRate).minim
 <p><b>Multinomial Logistic Regression with Tensorflow: </b>I referred to this YouTube video in order to do many of the features for this lab. I used the same template and similar procedures. It had good ideas on incorporating the hyperparameter for loss.<a href="https://www.youtube.com/watch?v=2JiXktBn_2M&t=462s
 ">https://www.youtube.com/watch?v=2JiXktBn_2M&t=462s
 </a><p>
-<p><b>Lecture 8 Source Code: </b>I referred to Lecture 8 Source code for linear regression in order to find out a structured procedure.
+<p><b>DL Lecture 2 Source Code (DeepLearning_Lesson2_SouceCode): </b>I referred to Lecture 8 Source code for linear regression in order to find out a structured procedure for Logistic Regression.
 <p>
+<p><b>Machine Learning Theory: </b>I referred to this site in order to learn more about theory for machine learning and Gradient Descent optimizer. This reference is used in my Evaluation and Discussion.<a href="http://ml-cheatsheet.readthedocs.io/en/latest/gradient_descent.html
+">http://ml-cheatsheet.readthedocs.io/en/latest/gradient_descent.html
+</a><p>
