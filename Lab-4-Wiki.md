@@ -128,7 +128,10 @@ The total loss is composed of the hyperParameter, regulation loss, which is depe
 The gradient descent optimizer is used to find the optimized model by factoring the minimum loss. The learning rate was 0.01, which is small. We keep it small because thought it might take longer to find the minima, it will accurately calculate it. For calculating it, it uses fifty epochs to feed the optimizer given the total loss. This is then tested by feeding random sets in batch size and finding the accuracy.
 </p>
 <br>
-
+<h3>Conclusion</h3>
+<p>
+The main results noted was that when the the hyperparameter was 0.01, it gave a better predictiosn rate of 0.8883. When it was a higher hyperparameter of 0.5, it gave a lower prediction rate of 0.8214. The explanation of this is because the higher hyperparameter gives a higher total loss. Therefore, it gives a worse prediction rate. Therefore, that explains the results and that makes sense from a logical perspective. 
+</p>
 <h3>Links</h3>
 <ul>
 <li><a href="https://github.com/santosh500/APL_PythonDL_2018/tree/master/Lab4/Source/">Source Code</a></li>
