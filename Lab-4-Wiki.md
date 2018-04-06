@@ -114,7 +114,7 @@ GDOptimizer =tf.train.GradientDescentOptimizer(learning_rate=learningRate).minim
 </br>
 <h3>Evaluation & Discussion</h3>
 <ul>
-<p>This project deals with optimizing the function by using a learning rate of 0.01 and a hyperParameter of 0.1. The method in which this is executed is that each image (28x28) pixels will be used as placeholder (X). In the same way the labels, which are 10 options for each digit from 0-9, will be used as a placeholder Y. Weight, which is how important each image is, is a variable and is based on teh size of each image and the variation of the 10 labels. The bias, which signals the tendency of the model, is give by the size of the labels. The regression fucntion is given as: </p>
+<p>This project deals with optimizing the function by using a learning rate of 0.01 and a hyperParameter of 0.1. The method in which this is executed is that each image (28x28) pixels will be used as placeholder (X). In the same way the labels, which are 10 options for each digit from 0-9, will be used as a placeholder Y. Weight, which is how important each image is, is a variable and is based on the size of each image and the variation of the 10 labels. The bias, which signals the tendency of the model, is give by the size of the labels. The regression function is given as: </p>
 <br>
 <h5>Y = X*weight + bias.</h5> 
 <br>
