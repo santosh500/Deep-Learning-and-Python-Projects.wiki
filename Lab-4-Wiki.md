@@ -118,7 +118,15 @@ GDOptimizer =tf.train.GradientDescentOptimizer(learning_rate=learningRate).minim
 <br>
 <h5>Y = X*weight + bias.</h5> 
 <br>
-</ul>
+<p>
+The total loss is composed of the hyperParameter, regulation loss, which is dependent on weight), and the general loss, which is calculating with the softmax cross entroy, which is a way to find the distance similar to Euclidean distance difference. The equation is given below:
+</p>
+<br>
+<h5>totalLoss= (hyperParameter * regulationLoss) + generalLoss</h5> 
+<br>
+<p>
+The gradient descent optimizer is used to find the optimized model by factoring the minimum loss. The learning rate was 0.01, which is small. We keep it small because thought it might take longer to find the minima, it will accurately calculate it. For calculating it, it uses fifty epochs to feed the optimizer given the total loss. This is then tested by feeding random sets in batch size and finding the accuracy.
+</p>
 <br>
 
 <h3>Links</h3>
