@@ -5,7 +5,7 @@
 <p>by Paul Charles</p>
 <br>
 <h3>Introduction</h3>
-<p>This lab deals with working with Tensorflow. This was the first project dealing wiith it. In this project, the goal was was to observe and create a Logistic regression model with a new dataset (MNIST). The optimizer, loss function was modeled based on the data and was implemented to create the logistic regression model. These values were then tested to predict the accuracy. After changing the hyperparameter, which is associated with the loss, similar results were then analyzed. I calculated the A number of online references were utilized in order to successfully complete this project. They can be noted in the references section.</p>
+<p>This lab deals with working with Tensorflow. This was the first project dealing with it. In this project, the goal was to observe and create a Logistic regression model with a new dataset (MNIST). The optimizer, loss function was modeled based on the data and was implemented to create the logistic regression model. These values were then tested to predict the accuracy. After changing the hyperparameter, which is associated with the loss, similar results were then analyzed. I calculated the A number of online references were utilized in order to successfully complete this project. They can be noted in the references section.</p>
 <br>
 <h3>Objective</h3>
 <ul>
@@ -17,7 +17,7 @@
 <h3>Approaches/Methods</h3>
 <ul>
 <li>Utilize intermediate level of Tensorflow</li>
-<li>Use a descent gradient optmizier to construct the model</li>
+<li>Use a descent gradient optimizer to construct the model</li>
 <li>Use placeholder, variables, and session from Tensorflow</li>
 <li>Use Tensorboard to visualize the output</li>
 <li>First step was to obtain the dataset, which was MNIST (tensorflow input_data)</li>
@@ -99,27 +99,27 @@ GDOptimizer =tf.train.GradientDescentOptimizer(learning_rate=learningRate).minim
 
 <br>
 <h3>Dataset</h3>
-<p>This dataset was obtained from the location: <a href="http://yann.lecun.com/exdb/mnist/">http://yann.lecun.com/exdb/mnist/</a>. This was from National Institute of Standards and Technology. This dataset has a training set of 60,000 training samples, and a test set of 10,000 samples. The dataset is available for Data science and machine learning studets and can be imported from the Tensorflow library. The dataset is composed of numerical digits from 0-9, which are handwritten by different individuals. There are labels that correspond to the actual digits for the written ones. As a result, this is an excellent dataset that can be used for machine learning.</p>
+<p>This dataset was obtained from the location: <a href="http://yann.lecun.com/exdb/mnist/">http://yann.lecun.com/exdb/mnist/</a>. This was from National Institute of Standards and Technology. This dataset has a training set of 60,000 training samples, and a test set of 10,000 samples. The dataset is available for Data science and machine learning students and can be imported from the Tensorflow library. The dataset is composed of numerical digits from 0-9, which are handwritten by different individuals. There are labels that correspond to the actual digits for the written ones. As a result, this is an excellent dataset that can be used for machine learning.</p>
 </br>
 <br>
 <h3>Parameters</h3>
 <ul>
 <li><b>Learning Rate: </b>This shows the depth of each step in the gradient descent optimizer. Larger rates mean it will be quicker but could be inaccurate. Smaller rates mean it will be slower, but will definitely find the minimum curve.</li>
 <li><b>Hyper Parameter: </b>This is a scalar for the regulation loss.</li>
-<li><b>Horizontal/Vertical Pixels: </b>This is the value of 28 because each image form the datset is 28x28 pixels.</li>
-<li><b>Label Parameters: </b>This is a constant value of 10 because the number of digts are 10, which are the possible labels.</li>
-<li><b>Loss: </b>This is how well the function performs at predicting outputs. It chagnes with the optimizer and is adjusted with optimization.</li>
+<li><b>Horizontal/Vertical Pixels: </b>This is the value of 28 because each image form the dataset is 28x28 pixels.</li>
+<li><b>Label Parameters: </b>This is a constant value of 10 because the number of digits are 10, which are the possible labels.</li>
+<li><b>Loss: </b>This is how well the function performs at predicting outputs. It changes with the optimizer and is adjusted with optimization.</li>
 <li><b>Gradient Descent Optimizer (GDOptimizer): </b>This to find the lowest point or minima to create the best optimizer but lowering the loss to a minimum.</li>
 </ul>
 </br>
 <h3>Evaluation & Discussion</h3>
 <ul>
-<p>This project deals with optimizing the funciton by using a learning rate of 0.01 and a hyperParameter of 0.1. The method in which this is executed is that each image (28x28) pixels will be used as placeholder (X). In the same way the labels, which are 10 options for each digit from 0-9, will be used as a placeholder Y. Weight, which is how important each image is, is a variable and is based on teh size of each image and the variation of the 10 labels. The bias, which signals the tendency of the model, is give by the size of the labels. The regression fucntion is given as: </p>
+<p>This project deals with optimizing the function by using a learning rate of 0.01 and a hyperParameter of 0.1. The method in which this is executed is that each image (28x28) pixels will be used as placeholder (X). In the same way the labels, which are 10 options for each digit from 0-9, will be used as a placeholder Y. Weight, which is how important each image is, is a variable and is based on teh size of each image and the variation of the 10 labels. The bias, which signals the tendency of the model, is give by the size of the labels. The regression fucntion is given as: </p>
 <br>
 <h5>Y = X*weight + bias.</h5> 
 <br>
 <p>
-The total loss is composed of the hyperParameter, regulation loss, which is dependent on weight), and the general loss, which is calculating with the softmax cross entroy, which is a way to find the distance similar to Euclidean distance difference. The equation is given below:
+The total loss is composed of the hyperParameter, regulation loss, which is dependent on weight), and the general loss, which is calculating with the softmax cross entropy, which is a way to find the distance similar to Euclidean distance difference. The equation is given below:
 </p>
 <br>
 <h5>totalLoss= (hyperParameter * regulationLoss) + generalLoss</h5> 
@@ -130,7 +130,7 @@ The gradient descent optimizer is used to find the optimized model by factoring 
 <br>
 <h3>Conclusion</h3>
 <p>
-The main results noted was that when the the hyperparameter was 0.01, it gave a better predictiosn rate of 0.8883. When it was a higher hyperparameter of 0.5, it gave a lower prediction rate of 0.8214. The explanation of this is because the higher hyperparameter gives a higher total loss. Therefore, it gives a worse prediction rate. Therefore, that explains the results and that makes sense from a logical perspective. 
+The main results noted was that when the hyperparameter was 0.01, it gave a better predictions rate of 0.8883. When it was a higher hyperparameter of 0.5, it gave a lower prediction rate of 0.8214. The explanation of this is because the higher hyperparameter gives a higher total loss. Therefore, it gives a worse prediction rate. Therefore, that explains the results and that makes sense from a logical perspective. 
 </p>
 <h3>Links</h3>
 <ul>
@@ -143,11 +143,11 @@ The main results noted was that when the the hyperparameter was 0.01, it gave a 
 <p><b>Standford University Notes and Tutorial for Logistic Regression: </b>I referred to this documentation in order to do many of the features for this lab. I used the same template and similar procedures.<a href="https://web.stanford.edu/class/cs20si/2017/lectures/notes_03.pdf
 ">https://web.stanford.edu/class/cs20si/2017/lectures/notes_03.pdf
 </a><p>
-<p><b>Multinomial Logistic Regression with Tensorflow: </b>I referred to this YouTube video in order to do many of the features for this lab. I used the same template and similar procedures. It had good ideas on incorporating the hyperparameter for loss.<a href="https://www.youtube.com/watch?v=2JiXktBn_2M&t=462s
+<p><b>Multinomial Logistic Regression with Tensorflow: </b>I referred to this YouTube video in order to do many of the features for this lab. I used the same template and similar procedures. It had good ideas on incorporating the hyperparameter for loss. <a href="https://www.youtube.com/watch?v=2JiXktBn_2M&t=462s
 ">https://www.youtube.com/watch?v=2JiXktBn_2M&t=462s
 </a><p>
 <p><b>DL Lecture 2 Source Code (DeepLearning_Lesson2_SouceCode): </b>I referred to Lecture 8 Source code for linear regression in order to find out a structured procedure for Logistic Regression.
 <p>
-<p><b>Machine Learning Theory: </b>I referred to this site in order to learn more about theory for machine learning and Gradient Descent optimizer. This reference is used in my Evaluation and Discussion.<a href="http://ml-cheatsheet.readthedocs.io/en/latest/gradient_descent.html
+<p><b>Machine Learning Theory: </b>I referred to this site in order to learn more about theory for machine learning and Gradient Descent optimizer. This reference is used in my Evaluation and Discussion. <a href="http://ml-cheatsheet.readthedocs.io/en/latest/gradient_descent.html
 ">http://ml-cheatsheet.readthedocs.io/en/latest/gradient_descent.html
 </a><p>
