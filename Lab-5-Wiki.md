@@ -75,9 +75,9 @@ tf.flags.DEFINE_string("one_data_file", "./data/rt-polaritydata/oneRating.txt", 
 
 
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab5/Documentation/NormalAccuracyConsole.PNG"/>
-<p><b>Hyper Parameter = 0.00</b> This image shows the results when the hyper parameter (L2 lamda) was 0.00, this is 0.76 accuracy and over 66193 loss</p>
+<p><b>Hyper Parameter = 1e-3</b> This image shows the results when the hyper parameter (learning rate) was 0.00, this is 0.76 accuracy and over 66193 loss</p>
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab5/Documentation/NormalAccuracyConsoleParameter.PNG"/>
-<p><b>Hyper Parameter = 0.50</b> This image shows the results when the hyper parameter (L2 lamda) was 0.50, this is 0.76 accuracy and over 66193 loss. As a result, there is no change when changing this hyper parameter </p>
+<p><b>Hyper Parameter = 1e-5</b> This image shows the results when the hyper parameter (learning rate) was 0.50, this is 0.76 accuracy and over 4.05 loss. As a result, there is a change with loss when hyperparameter changes. </p>
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab5/Documentation/TensorflowGraph1.PNG"/>
 <p><b>Tensorboard View</b> This image shows the Tensorboard result for the graph. As can be seen it used the Adams optimizer.</p>
 
@@ -99,23 +99,17 @@ tf.flags.DEFINE_string("one_data_file", "./data/rt-polaritydata/oneRating.txt", 
 </br>
 <h3>Evaluation & Discussion</h3>
 <ul>
-<p>This project deals with optimizing the function by using a learning rate of 1e3 for the Adam's optimizer and a hyperParameter of 0.3 for the other situation. The way in which the convulutional neural network works for our model is through word embedding. In this situaiton the text is translated to numbers. The neural network moves forward through the nodes in a feedforward manner. Therefore the CNN learns the relationships as the network moves forward and that trains the network.    </p>
+<p>This project deals with optimizing the function by using a learning rate of 1e3 for the Adam's optimizer and a hyperParameter of 0.3 for the other situation. The way in which the convulutional neural network works for our model is through word embedding. In this situaiton the text is translated to numbers. The neural network moves forward through the nodes in a feedforward manner. Therefore the CNN learns the relationships as the network moves forward and that trains the network. As can be seen in the figure below, the Stochastic graident descent is good for performing updates with varied data. It is highly efficient with large amounts of data. This is used with the Adams optimizer. </p>
 <br>
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab5/Documentation/imageSchochastic.PNG"></img>
 <br>
 <p>
-The total loss is composed of the hyperParameter, regulation loss, which is dependent on weight, and the general loss, which is calculated with the softmax cross entropy, which is a way to find the distance similar to Euclidean distance difference.  The equation is given below:
-</p>
-<br>
-<h5>totalLoss= (hyperParameter * regulationLoss) + generalLoss</h5> 
-<br>
-<p>
-The gradient descent optimizer is used to find the optimized model by factoring the minimum loss. The learning rate was 0.01, which is small. We keep it small because though it might take longer to find the minima, it will accurately calculate it. For calculating it, it uses fifty epochs to feed the optimizer given the total loss. This is then tested by feeding random sets in batch size and finding the accuracy.
+The pooling reduces the and loses nodes, but it is used to retain the information that is important. That is noted with the pooling layer in the code. It also incorporates dropout, which is when the nodes are dropped form the system tha tare unimportant.
 </p>
 <br>
 <h3>Conclusion</h3>
 <p>
-The main results noted was that when the hyperparameter was 0.01, it gave a better predictions rate of 0.8883. When it was a higher hyperparameter of 0.5, it gave a lower prediction rate of 0.8214. The explanation of this is because the higher hyperparameter gives a higher total loss. Therefore, it gives a worse prediction rate. Therefore, that explains the results and that makes sense from a logical perspective.
+The main results noted was that when the hyperparameter was 1e-3 for the Adams Optimizer learning rate, it gave a very high loss, 66193, but an accuracy of 0.76. The accuracy seems to make sense because their are five classes and data samples that equaled 100 for each class. When it was a lower hyperparameter of 1e-5, it gave the same accuracy but a signficantly lower loss of 4.05. This also makes sense because the lower the training rate with the Adams optimizer, the lower the risk is associated with the calculation. As a result, the loss was signficantly lower. Therefore the results make sense from a theoretical perspective.
 </p>
 <h3>Links</h3>
 <ul>
@@ -131,7 +125,7 @@ The main results noted was that when the hyperparameter was 0.01, it gave a bett
 <p><b>Multinomial Logistic Regression with Tensorflow: </b>I referred to this YouTube video in order to do many of the features for this lab. I used the same template and similar procedures. It had good ideas on incorporating the hyperparameter for loss. <a href="https://www.youtube.com/watch?v=2JiXktBn_2M&t=462s
 ">https://www.youtube.com/watch?v=2JiXktBn_2M&t=462s
 </a><p>
-<p><b>DL Lecture 2 Source Code (DeepLearning_Lesson2_SouceCode): </b>I referred to Lecture 8 Source code for linear regression in order to find out a structured procedure for Logistic Regression.
+<p><b>DL Lecture 4 Source Code (DeepLearning_Lesson2_SouceCode): </b>I referred to Lecture 4 Source code for CNN in order to find out a structured procedure for Text Classification. <b>I reused this code</b>.
 <p>
 <p><b>Machine Learning Theory: </b>I referred to this site in order to learn more about theory for machine learning and Gradient Descent optimizer. This reference is used in my Evaluation and Discussion. <a href="http://ml-cheatsheet.readthedocs.io/en/latest/gradient_descent.html
 ">http://ml-cheatsheet.readthedocs.io/en/latest/gradient_descent.html
