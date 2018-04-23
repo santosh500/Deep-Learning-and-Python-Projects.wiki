@@ -29,72 +29,57 @@
 <br>
 <h3>Workflow</h3>
 <code>
-#Parameters
-learningRate = 0.01
-hyperParameter = 0.01
-horizontalPixels = 28
-verticalPixels=28
-labelVariations = 10
+# Data loading params
+tf.flags.DEFINE_float("dev_sample_percentage", .1, "Percentage of the training data to use for validation")
+tf.flags.DEFINE_string("five_data_file", "./data/rt-polaritydata/fiveRating.txt", "Data source for the five data.")
+tf.flags.DEFINE_string("four_data_file", "./data/rt-polaritydata/fourRating.txt", "Data source for the four data.")
+tf.flags.DEFINE_string("three_data_file", "./data/rt-polaritydata/threeRating.txt", "Data source for the three data.")
+tf.flags.DEFINE_string("two_data_file", "./data/rt-polaritydata/twoRating.txt", "Data source for the two data.")
+tf.flags.DEFINE_string("one_data_file", "./data/rt-polaritydata/oneRating.txt", "Data source for the one data.")
 </code>
-<p><b>Parameters</b> This code shows the parameters, which was the first part of the workflow.</p>
+<br>
 <code>
-# Placeholders and Variables
-X = tf.placeholder(tf.float32, [50, horizontalPixels*verticalPixels])
-Y = tf.placeholder(tf.float32, [50, labelVariations])
-weight = tf.Variable(tf.random_normal(shape=[horizontalPixels*verticalPixels, labelVariations], stddev=0.01))
-bias = tf.Variable(tf.zeros([1, labelVariations]))
+ # Define Training procedure
+ # Utilize the Adam optimizer to help train the model
+        global_step = tf.Variable(0, name="global_step", trainable=False)
+        optimizer = tf.train.AdamOptimizer(1e-3)
+        grads_and_vars = optimizer.compute_gradients(cnn.loss)
+        train_op = optimizer.apply_gradients(grads_and_vars, global_step=global_step)
 </code>
-<p><b>Placeholders and Variables</b> This code shows the placeholders and variables, which was the second part of the workflow.</p>
+<br>
 <code>
-#Logistic Regression and Loss Functions
-logisticRegression = tf.matmul(X, weight) + bias
-generalLoss = tf.reduce_mean(tf.nn.softmax_cross_entropy_with_logits_v2(logits=logisticRegression, labels=Y))
-regulationLoss = tf.nn.l2_loss(weight)
-totalLoss= (hyperParameter * regulationLoss) + generalLoss
+ # Embedding layer
+        with tf.device('/cpu:0'), tf.name_scope("embedding"):
+            self.W = tf.Variable(
+                tf.random_uniform([vocab_size, embedding_size], -1.0, 1.0),
+                name="W")
+            self.embedded_chars = tf.nn.embedding_lookup(self.W, self.input_x)
+            self.embedded_chars_expanded = tf.expand_dims(self.embedded_chars, -1)
 </code>
-<p><b>Logistic Regressiona and Loss functions</b> This code defines the logistric regression model withich ontains the weight and bias. It also contains the loss functions, which was the third part of the workflow.</p>
+<br>
 <code>
-# Gradient Descent Optimizer
-GDOptimizer =tf.train.GradientDescentOptimizer(learning_rate=learningRate).minimize(totalLoss)
+ # Load data from files
+    five_examples = list(open(five_data_file, "r").readlines())
+    five_examples = [s.strip() for s in five_examples]
+    four_examples = list(open(four_data_file, "r").readlines())
+    four_examples = [s.strip() for s in four_examples]
+    three_examples = list(open(three_data_file, "r").readlines())
+    three_examples = [s.strip() for s in three_examples]
+    two_examples = list(open(two_data_file, "r").readlines())
+    two_examples = [s.strip() for s in two_examples]
+    one_examples = list(open(one_data_file, "r").readlines())
+    one_examples = [s.strip() for s in one_examples]
 </code>
-<p><b>Gradient Descent Optimizer</b> Utilizes learning rate to minimize total loss.</p>
-<code>
-#Find model for optimizer
-    session.run(tf.global_variables_initializer())
-    writer = tf.summary.FileWriter('./graphs/logisticRegressionDLLab', session.graph)
-    #Number of epochs (50)
-    for i in range(50):
-        #Number of batches (50)
-        for _ in range(50):
-            #Divides into Xset and Yset for each batch
-            Xset, Yset = dataset.train.next_batch(50)
-            # Divides into Xset and Yset for each batch
-            session.run([GDOptimizer, generalLoss], feed_dict={X: Xset, Y: Yset})
-    writer.close()
-</code>
-<p><b>Create model</b> This code creates the model. Tensorboard features are noted in teh code ("FileWriter")</p>
-<code>
-#Find Accuracy
-    accuratePredictions = 0
-    for i in range(200):
-        Xset, Yset = dataset.test.next_batch(50)
-        nullVal, loss_batch, logits_batch = session.run([GDOptimizer, totalLoss, logisticRegression], feed_dict={X: Xset, Y:Yset})
-        predictions = tf.nn.softmax(logits_batch)
-        totalCorrect = tf.equal(tf.argmax(predictions, 1), tf.argmax(Yset, 1))
-        accuracy = tf.reduce_sum(tf.cast(totalCorrect, tf.float32))
-        accuratePredictions += session.run(accuracy)
-    print( "Correct Predictions Rate {0}".format(accuratePredictions / 10000))
-</code>
-<p><b>Find accuracy</b> This code finds the accuracy of the model.</p>
 
 
 
-<img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab4/Documentation/ResultsHP0.01.PNG"/>
-<p><b>Hyper Parameter = 0.01</b> This image shows the results when the hyper parameter was 0.01, which is near 0.89</p>
-<img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab4/Documentation/ResultsHP0.50.PNG"/>
-<p><b>Hyper Parameter = 0.50</b> This image shows the results when the hyper parameter was 0.50, which rounds down to 0.82 </p>
-<img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab4/Documentation/TensorboardPhoto1.PNG"/>
-<p><b>Tensorboard View</b> This image shows the Tensorboard result.</p>
+
+<img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab5/Documentation/NormalAccuracyConsole.PNG"/>
+<p><b>Hyper Parameter = 0.00</b> This image shows the results when the hyper parameter (L2 lamda) was 0.00, this is 0.76 accuracy and over 66193 loss</p>
+<img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab5/Documentation/NormalAccuracyConsoleParameter.PNG"/>
+<p><b>Hyper Parameter = 0.50</b> This image shows the results when the hyper parameter (L2 lamda) was 0.50, this is 0.76 accuracy and over 66193 loss. As a result, there is no change when changing this hyper parameter </p>
+<img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab5/Documentation/TensorflowGraph1.PNG"/>
+<p><b>Tensorboard View</b> This image shows the Tensorboard result for the graph. As can be seen it used the Adams optimizer.</p>
 
 
 <br>
