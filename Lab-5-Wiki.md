@@ -99,9 +99,9 @@ tf.flags.DEFINE_string("one_data_file", "./data/rt-polaritydata/oneRating.txt", 
 </br>
 <h3>Evaluation & Discussion</h3>
 <ul>
-<p>This project deals with optimizing the function by using a learning rate of 1e3 for the Adam's optimizer and a hyperParameter of 0.3 for the other situation. The method in which this is executed is that each image (28x28) pixels will be used as placeholder (X). In the same way the labels, which are 10 options for each digit from 0-9, will be used as a placeholder Y. Weight, which is how important each image is, is a variable and is based on the size of each image and the variation of the 10 labels. The bias, which signals the tendency of the model, is given by the size of the labels. The regression function is given as </p>
+<p>This project deals with optimizing the function by using a learning rate of 1e3 for the Adam's optimizer and a hyperParameter of 0.3 for the other situation. The way in which the convulutional neural network works for our model is through word embedding. In this situaiton the text is translated to numbers. The neural network moves forward through the nodes in a feedforward manner. Therefore the CNN learns the relationships as the network moves forward and that trains the network.    </p>
 <br>
-<h5>Y = X*weight + bias.</h5> 
+<img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab5/Documentation/imageSchochastic.PNG"></img>
 <br>
 <p>
 The total loss is composed of the hyperParameter, regulation loss, which is dependent on weight, and the general loss, which is calculated with the softmax cross entropy, which is a way to find the distance similar to Euclidean distance difference.  The equation is given below:
