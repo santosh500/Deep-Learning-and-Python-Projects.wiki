@@ -84,7 +84,7 @@ tf.flags.DEFINE_string("one_data_file", "./data/rt-polaritydata/oneRating.txt", 
 
 <br>
 <h3>Dataset</h3>
-<p>This dataset was obtained from the location: <a href="http://yann.lecun.com/exdb/mnist/">http://yann.lecun.com/exdb/mnist/</a>. This was from National Institute of Standards and Technology. This dataset has a training set of 60,000 training samples, and a test set of 10,000 samples. The dataset is available for Data science and machine learning students and can be imported from the Tensorflow library. The dataset is composed of numerical digits from 0-9, which are handwritten by different individuals. There are labels that correspond to the actual digits for the written ones. As a result, this is an excellent dataset that can be used for machine learning.</p>
+<p>This dataset called Restaurant reviews was obtained from the location: <a href="https://www.kaggle.com/c/restaurant-reviews/data">https://www.kaggle.com/c/restaurant-reviews/data</a>. This was from Kaggle and organized by Yandex School of Data Analysis at Imperial College London. The format is the number followed by the review.</p>
 </br>
 <br>
 <h3>Parameters</h3>
