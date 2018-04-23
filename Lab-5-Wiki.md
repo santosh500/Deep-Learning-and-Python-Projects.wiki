@@ -84,22 +84,22 @@ tf.flags.DEFINE_string("one_data_file", "./data/rt-polaritydata/oneRating.txt", 
 
 <br>
 <h3>Dataset</h3>
-<p>This dataset called Restaurant reviews was obtained from the location: <a href="https://www.kaggle.com/c/restaurant-reviews/data">https://www.kaggle.com/c/restaurant-reviews/data</a>. This was from Kaggle and organized by Yandex School of Data Analysis at Imperial College London. The format is the number followed by the review.</p>
+<p>This dataset called <b>Restaurant reviews</b> was obtained from the location: <a href="https://www.kaggle.com/c/restaurant-reviews/data">https://www.kaggle.com/c/restaurant-reviews/data</a>. This was from Kaggle and organized by Yandex School of Data Analysis at Imperial College London. The format is the number followed by the review.</p>
 </br>
 <br>
 <h3>Parameters</h3>
 <ul>
 <li><b>Learning Rate: </b>This shows the depth of each step in the gradient descent optimizer. Larger rates mean it will be quicker but could be inaccurate. Smaller rates mean it will be slower, but will definitely find the minimum curve.</li>
-<li><b>Hyper Parameter: </b>This is a scalar for the regulation loss.</li>
-<li><b>Horizontal/Vertical Pixels: </b>This is the value of 28 because each image form the dataset is 28x28 pixels.</li>
+<li><b>L2 regularization lambda: </b>Used to reduce overfitting and variance</li>
+<li><b>Dropout keep probability: </b>This is a parameter to analyze the dropout rate of nodes.</li>
 <li><b>Label Parameters: </b>This is a constant value of 10 because the number of digits are 10, which are the possible labels.</li>
 <li><b>Loss: </b>This is how well the function performs at predicting outputs. It changes with the optimizer and is adjusted with optimization.</li>
-<li><b>Gradient Descent Optimizer (GDOptimizer): </b>This to find the lowest point or minima to create the best optimizer but lowering the loss to a minimum.</li>
+<li><b>Adam Optimizer: </b>This to find the lowest point or minima to create the best optimizer but lowering the loss to a minimum. Uses stochastic gradient procedure in which the learning rate does not change.</li>
 </ul>
 </br>
 <h3>Evaluation & Discussion</h3>
 <ul>
-<p>This project deals with optimizing the function by using a learning rate of 0.01 and a hyperParameter of 0.1. The method in which this is executed is that each image (28x28) pixels will be used as placeholder (X). In the same way the labels, which are 10 options for each digit from 0-9, will be used as a placeholder Y. Weight, which is how important each image is, is a variable and is based on the size of each image and the variation of the 10 labels. The bias, which signals the tendency of the model, is given by the size of the labels. The regression function is given as </p>
+<p>This project deals with optimizing the function by using a learning rate of 1e3 for the Adam's optimizer and a hyperParameter of 0.3 for the other situation. The method in which this is executed is that each image (28x28) pixels will be used as placeholder (X). In the same way the labels, which are 10 options for each digit from 0-9, will be used as a placeholder Y. Weight, which is how important each image is, is a variable and is based on the size of each image and the variation of the 10 labels. The bias, which signals the tendency of the model, is given by the size of the labels. The regression function is given as </p>
 <br>
 <h5>Y = X*weight + bias.</h5> 
 <br>
@@ -119,8 +119,8 @@ The main results noted was that when the hyperparameter was 0.01, it gave a bett
 </p>
 <h3>Links</h3>
 <ul>
-<li><a href="https://github.com/santosh500/APL_PythonDL_2018/tree/master/Lab4/Source/">Source Code</a></li>
-<li><a href="https://github.com/santosh500/APL_PythonDL_2018/tree/master/Lab4/Documentation">Documentation</a></li>
+<li><a href="https://github.com/santosh500/APL_PythonDL_2018/tree/master/Lab5/Source/">Source Code</a></li>
+<li><a href="https://github.com/santosh500/APL_PythonDL_2018/tree/master/Lab5/Documentation">Documentation</a></li>
 </ul>
 <br>
 <h3>References</h3>
