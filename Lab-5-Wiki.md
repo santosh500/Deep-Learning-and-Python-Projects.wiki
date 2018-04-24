@@ -74,7 +74,16 @@ tf.flags.DEFINE_string("one_data_file", "./data/rt-polaritydata/oneRating.txt", 
 
 <br>
 <h3>Dataset</h3>
-<p>This dataset called <b>Restaurant reviews</b> was obtained from the location: <a href="https://www.kaggle.com/c/restaurant-reviews/data">https://www.kaggle.com/c/restaurant-reviews/data</a>. This was from Kaggle and organized by Yandex School of Data Analysis at Imperial College London. The format is the number followed by the review.</p>
+<p>This dataset called <b>Restaurant reviews</b> was obtained from the location: <a href="https://www.kaggle.com/c/restaurant-reviews/data">https://www.kaggle.com/c/restaurant-reviews/data</a>. This was from Kaggle and organized by Yandex School of Data Analysis at Imperial College London. The format is the number followed by the review. I created a project that is seen in my source code called: <a href="https://github.com/santosh500/APL_PythonDL_2018/tree/master/Lab5/Source/Projectparser">Projectparser</a>  in order to take the original dataset and sort it out into different datasets:
+<ul>
+<li>fiveRating.txt</li>
+<li>fourRating.txt</li>
+<li>threeRating.txt</li>
+<li>twoRating.txt</li>
+<li>oneRating.txt</li>
+</ul>
+
+</p>
 </br>
 <br>
 <h3>Parameters</h3>
