@@ -5,7 +5,7 @@
 <p>by Paul Charles</p>
 <br>
 <h3>Introduction</h3>
-<p>This lab deals with working with understanding the concepts of Convulutional Neural Networks (CNN) with the example of Text Classification. This lab was conducted by utilizing the DL Lecture 4 source code to train a neural network to classify Yelp reviews into five classes, which are based on the number of "stars" that users give them. As a result, it is divided into five different classes based on stars. The model was evaluated based on hyperparameter change. This was executed in Tensorflow</p>
+<p>This lab deals with working with understanding the concepts of Convolutional Neural Networks (CNN) with the example of Text Classification. This lab was conducted by utilizing the DL Lecture 4 source code to train a neural network to classify Restaurant reviews into five classes, which are based on the number of "stars" that user gave them. As a result, it is divided into five different classes based on stars. The model was evaluated based on hyperparameter change such as learning rate in Adam Optimizer as well as the Lamda L2 parameter. This was executed in Tensorflow</p>
 <br>
 <h3>Objective</h3>
 <ul>
@@ -16,8 +16,8 @@
 <br>
 <h3>Approaches/Methods</h3>
 <ul>
-<li>Load the data with for each class, which is found in the data folder</li>
-<li>Set hyperparameters such as embedding dimnsion, filter size, and dropout keep probability</li>
+<li>Load the data for each class, which is found in the data folder</li>
+<li>Set hyperparameters such as embedding dimension, filter size, and dropout keep probability</li>
 <li>Set training parameters such as epochs, checkpoints, etc.</li>
 <li>Use Adam optimizer to construct the model</li>
 <li>Use placeholder, variables, and session from Tensorflow</li>
@@ -28,7 +28,9 @@
 </ul> 
 <br>
 <h3>Workflow</h3>
+<p><b>Loading Datar</b></p>
 <code>
+#From DL Lecture 4 source code
 # Data loading params
 tf.flags.DEFINE_float("dev_sample_percentage", .1, "Percentage of the training data to use for validation")
 tf.flags.DEFINE_string("five_data_file", "./data/rt-polaritydata/fiveRating.txt", "Data source for the five data.")
@@ -38,7 +40,9 @@ tf.flags.DEFINE_string("two_data_file", "./data/rt-polaritydata/twoRating.txt", 
 tf.flags.DEFINE_string("one_data_file", "./data/rt-polaritydata/oneRating.txt", "Data source for the one data.")
 </code>
 <br>
+<p><b>Adam Optimizer</b></p>
 <code>
+#From DL Lecture 4 source code
  # Define Training procedure
  # Utilize the Adam optimizer to help train the model
         global_step = tf.Variable(0, name="global_step", trainable=False)
@@ -47,7 +51,9 @@ tf.flags.DEFINE_string("one_data_file", "./data/rt-polaritydata/oneRating.txt", 
         train_op = optimizer.apply_gradients(grads_and_vars, global_step=global_step)
 </code>
 <br>
+<p><b>Embedding Layer</b></p>
 <code>
+#From DL Lecture 4 source code
  # Embedding layer
         with tf.device('/cpu:0'), tf.name_scope("embedding"):
             self.W = tf.Variable(
@@ -57,27 +63,11 @@ tf.flags.DEFINE_string("one_data_file", "./data/rt-polaritydata/oneRating.txt", 
             self.embedded_chars_expanded = tf.expand_dims(self.embedded_chars, -1)
 </code>
 <br>
-<code>
- # Load data from files
-    five_examples = list(open(five_data_file, "r").readlines())
-    five_examples = [s.strip() for s in five_examples]
-    four_examples = list(open(four_data_file, "r").readlines())
-    four_examples = [s.strip() for s in four_examples]
-    three_examples = list(open(three_data_file, "r").readlines())
-    three_examples = [s.strip() for s in three_examples]
-    two_examples = list(open(two_data_file, "r").readlines())
-    two_examples = [s.strip() for s in two_examples]
-    one_examples = list(open(one_data_file, "r").readlines())
-    one_examples = [s.strip() for s in one_examples]
-</code>
-
-
-
 
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab5/Documentation/NormalAccuracyConsole.PNG"/>
-<p><b>Hyper Parameter = 1e-3</b> This image shows the results when the hyper parameter (learning rate) was 0.00, this is 0.76 accuracy and over 66193 loss</p>
+<p><b>Hyper Parameter (Learning) = 1e-3</b> This image shows the results when the hyper parameter (learning rate) was 0.00, this is 0.76 accuracy and over 66193 loss, which is extremely high</p>
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab5/Documentation/NormalAccuracyConsoleParameter.PNG"/>
-<p><b>Hyper Parameter = 1e-5</b> This image shows the results when the hyper parameter (learning rate) was 0.50, this is 0.76 accuracy and over 4.05 loss. As a result, there is a change with loss when hyperparameter changes. </p>
+<p><b>Hyper Parameter = 1e-5</b> This image shows the results when the hyper parameter (learning rate) was 0.50, this is 0.76 accuracy and over 4.05 loss. As a result, there is a significant lower in loss when hyperparameter changes. </p>
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab5/Documentation/TensorflowGraph1.PNG"/>
 <p><b>Tensorboard View</b> This image shows the Tensorboard result for the graph. As can be seen it used the Adams optimizer.</p>
 
