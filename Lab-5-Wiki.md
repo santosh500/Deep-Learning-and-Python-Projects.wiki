@@ -130,3 +130,10 @@ The main results noted was that when the hyperparameter was 1e-3 for the Adams O
 <p><b>Machine Learning Theory: </b>I referred to this site in order to learn more about theory for machine learning and Gradient Descent optimizer. This reference is used in my Evaluation and Discussion. <a href="http://ml-cheatsheet.readthedocs.io/en/latest/gradient_descent.html
 ">http://ml-cheatsheet.readthedocs.io/en/latest/gradient_descent.html
 </a><p>
+<p><b>Lamda L2 parameter Theory: </b>I referred to this site in order to learn more about labmda and how it influenced my study of CNN networks in the code. This reference is used in my Evaluation and Discussion. <a href="https://stackoverflow.com/questions/12182063/how-to-calculate-the-regularization-parameter-in-linear-regression">https://stackoverflow.com/questions/12182063/how-to-calculate-the-regularization-parameter-in-linear-regression
+</a><p>
+<p><b>Adam Optimizer Theory: </b>I referred to this site in order to learn more about Adam Optomizer and Stochastic gradient theory. This reference is used in my Evaluation and Discussion, as well as the image/equation. <a href="https://machinelearningmastery.com/adam-optimization-algorithm-for-deep-learning/
+">https://machinelearningmastery.com/adam-optimization-algorithm-for-deep-learning/
+</a><p>
+<p><b>Adam Optimizer Theory: </b>I referred to this site in order to learn more about Adam Optomizer and Stochastic gradient theory. This reference is used in my Evaluation and Discussion, as well as the image/equation. <a href="http://ruder.io/optimizing-gradient-descent/">http://ruder.io/optimizing-gradient-descent/
+</a><p>
