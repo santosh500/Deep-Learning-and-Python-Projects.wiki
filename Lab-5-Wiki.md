@@ -129,3 +129,4 @@ The main results noted was that when the hyperparameter was 1e-3 for the Adams O
 </a><p>
 <p><b>Adam Optimizer Theory: </b>I referred to this site in order to learn more about Adam Optomizer and Stochastic gradient theory. This reference is used in my Evaluation and Discussion, as well as the image/equation. <a href="http://ruder.io/optimizing-gradient-descent/">http://ruder.io/optimizing-gradient-descent/
 </a><p>
+<p><b>Restaurant reviews dataset</b>  This was from Kaggle and organized by Yandex School of Data Analysis at Imperial College London. The format is the number followed by the review. <a href="https://www.kaggle.com/c/restaurant-reviews/data">https://www.kaggle.com/c/restaurant-reviews/data</a></p>
