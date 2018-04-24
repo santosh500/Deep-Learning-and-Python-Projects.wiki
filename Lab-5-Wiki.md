@@ -89,12 +89,14 @@ tf.flags.DEFINE_string("one_data_file", "./data/rt-polaritydata/oneRating.txt", 
 </br>
 <h3>Evaluation & Discussion</h3>
 <ul>
-<p>This project deals with optimizing the function by using a learning rate of 1e3 for the Adam's optimizer and a hyperParameter of 0.3 for the other situation. The way in which the convulutional neural network works for our model is through word embedding. In this situaiton the text is translated to numbers. The neural network moves forward through the nodes in a feedforward manner. Therefore the CNN learns the relationships as the network moves forward and that trains the network. As can be seen in the figure below, the Stochastic graident descent is good for performing updates with varied data. It is highly efficient with large amounts of data. This is used with the Adams optimizer. </p>
+<p>This project deals with optimizing the function by using a learning rate of 1e-3 for the Adam's optimizer and a hyperParameter of 1e-5 for the other situation. The way in which the convolutional neural network works for our model is through word embedding. In this situaiton the text is translated to numbers. The neural network moves forward through the nodes in a feedforward manner. Therefore the CNN learns the relationships as the network moves forward and that trains the network. As can be seen in the figure below (see references), the Stochastic graident descent is good for performing updates with varied data. It is highly efficient with large amounts of data. This is used with the Adams optimizer. </p>
 <br>
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab5/Documentation/imageSchochastic.PNG"></img>
 <br>
 <p>
-The pooling reduces the and loses nodes, but it is used to retain the information that is important. That is noted with the pooling layer in the code. It also incorporates dropout, which is when the nodes are dropped form the system tha tare unimportant.
+The pooling reduces the and loses nodes, but it is used to retain the information that is important. That is noted with the pooling layer in the code. It also incorporates dropout, which is when the nodes are dropped form the system that are unimportant.
+<br>
+The results gave a decent but not ideal accuracy of 76%, which is acceptable for only five classes. However, the loss was really high. Even after the learning rate was lowered, it still gave a loss of 4.05, which is still relatively high. However, it was learned that lowering the learning rate for Adam's Optimizer allows for a signficantly better loss, even though the model is not the most ideal.
 </p>
 <br>
 <h3>Conclusion</h3>
