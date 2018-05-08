@@ -107,24 +107,17 @@ tf.flags.DEFINE_string("one_data_file", "./data/rt-polaritydata/oneRating.txt", 
 </br>
 <h3>Evaluation & Discussion</h3>
 <ul>
-<p>This project deals with understanding the performance of the various neural networks of CNN, LSTM, and RNN. Based on the results, it looked like CNN gave the most ideal results with 84hyperParameter of 1e-5 for the other situation. The way in which the convolutional neural network works for our model is through word embedding. In this situaiton the text is translated to numbers. The neural network moves forward through the nodes in a feedforward manner. Therefore the CNN learns the relationships as the network moves forward and that trains the network. As can be seen in the figure below (see references), the Stochastic graident descent is good for performing updates with varied data. It is highly efficient with large amounts of data. This is used with the Adams optimizer. </p>
-<br>
-<img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab5/Documentation/imageSchochastic.PNG"></img>
-<br>
-<p>
-The pooling reduces the and loses nodes, but it is used to retain the information that is important. That is noted with the pooling layer in the code. It also incorporates dropout, which is when the nodes are dropped form the system that are unimportant.
-<br>
-The results gave a decent but not ideal accuracy of 76%, which is acceptable for only five classes. However, the loss was really high. Even after the learning rate was lowered, it still gave a loss of 4.05, which is still relatively high. However, it was learned that lowering the learning rate for Adam's Optimizer allows for a signficantly better loss, even though the model is not the most ideal.
+<p>This project deals with understanding the performance of the various neural networks of CNN, LSTM, and RNN. Based on the results, it looked like CNN gave the most ideal results with 0.846 and . On the other hand, LSTM gave 0.05 for accuracy and a loss of 7.64. The RNN network gave an accuracy of 0.047 and a loss of 7.23. The results for CNN made sense because it provided 0.84, which is reasonable. However, the accuracy for RNN and LSTM were unreasonably low. As a result, it was assumed that their could be a flaw in the procedure. One idea that I would assume is that a larger dataset would give better results. Neural networks train better with more data. As a result, that would be more useful. I would agree, however, that it made sense that it made sense that CNN would perform better than RNN/LSTM. The reason for this is due to the fact that CNN tends to be a better suit for text classification because of the maxpooling later of identifying trends in words. However, the extremely large difference in performance is greatly questionable, as mentioned before. It also made sense that LSTM would perform better than RNN, which it did. The reason for this is due to the fact that LSTM is better at retaining and memorizing information than normal RNN. As a result, this hints to the slightly better success of LSTM over RNN. </p>
 </p>
 <br>
 <h3>Conclusion</h3>
 <p>
-The main results noted was that when the hyperparameter was 1e-3 for the Adams Optimizer learning rate, it gave a very high loss, 66193, but an accuracy of 0.76. The accuracy seems to make sense because their are five classes and data samples that equaled 100 for each class. When it was a lower hyperparameter of 1e-5, it gave the same accuracy but a signficantly lower loss of 4.05. This also makes sense because the lower the training rate with the Adams optimizer, the lower the risk is associated with the calculation. As a result, the loss was signficantly lower. Therefore the results make sense from a theoretical perspective.
+The main results, although very unreasonable, did however make sense. It made sense from a theoretical perspective that CNN would perform better than RNN and LSTM. It also made sense that LSTM would be slightly better in performance then RNN, in which it did. As a result, this does hint to some success of the lab. However, the RNN and LSTM numerical performance was extremely low and that hints to some issues with my procedure. Regardless, I would have to agree that this was a good learning experience because I was able to note the difference between the three different neural networks and do a comparison analysis. It was good to understand this from a practical perspective. However, I felt I could learn and understand the theory more. Overall, however, it was a good project.
 </p>
 <h3>Links</h3>
 <ul>
-<li><a href="https://github.com/santosh500/APL_PythonDL_2018/tree/master/Lab5/Source/">Source Code</a></li>
-<li><a href="https://github.com/santosh500/APL_PythonDL_2018/tree/master/Lab5/Documentation">Documentation</a></li>
+<li><a href="https://github.com/santosh500/APL_PythonDL_2018/tree/master/Lab6/Source/">Source Code</a></li>
+<li><a href="https://github.com/santosh500/APL_PythonDL_2018/tree/master/Lab6/Documentation">Documentation</a></li>
 </ul>
 <br>
 <h3>References</h3>
