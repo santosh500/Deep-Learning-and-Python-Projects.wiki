@@ -4,6 +4,7 @@
 <h3>Author</h3>
 <p>by Paul Charles</p>
 <br>
+<h3>Demo</h3>
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/DL_ICP7/Documentation/CartPole1.PNG"/>
 <p><b>Cart Pole with no DNQ</b> This image shows Cart pole being utilized.</p>
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/DL_ICP7/Documentation/CartPole2.PNG"/>
@@ -17,44 +18,18 @@
 </br>
 <h3>Evaluation & Discussion</h3>
 <ul>
-<p>This project deals with optimizing the function by using a learning rate of 1e-3 for the Adam's optimizer and a hyperParameter of 1e-5 for the other situation. The way in which the convolutional neural network works for our model is through word embedding. In this situaiton the text is translated to numbers. The neural network moves forward through the nodes in a feedforward manner. Therefore the CNN learns the relationships as the network moves forward and that trains the network. As can be seen in the figure below (see references), the Stochastic graident descent is good for performing updates with varied data. It is highly efficient with large amounts of data. This is used with the Adams optimizer. </p>
+<p>The results were all negative for both the Cart Pole and the Mountain Car for both sample and reward. Since it is negative, it doesn't get controlled well. And the punishment/reward is not utilized efficiently. However, when it did have DNQ, it was easier to control and it never failed. Therefore, this shows that DNQ is a better agent for reinforcement learning. </p>
 <br>
-<img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab5/Documentation/imageSchochastic.PNG"></img>
-<br>
-<p>
-The pooling reduces the and loses nodes, but it is used to retain the information that is important. That is noted with the pooling layer in the code. It also incorporates dropout, which is when the nodes are dropped form the system that are unimportant.
-<br>
-The results gave a decent but not ideal accuracy of 76%, which is acceptable for only five classes. However, the loss was really high. Even after the learning rate was lowered, it still gave a loss of 4.05, which is still relatively high. However, it was learned that lowering the learning rate for Adam's Optimizer allows for a signficantly better loss, even though the model is not the most ideal.
-</p>
-<br>
-<h3>Conclusion</h3>
-<p>
-The main results noted was that when the hyperparameter was 1e-3 for the Adams Optimizer learning rate, it gave a very high loss, 66193, but an accuracy of 0.76. The accuracy seems to make sense because their are five classes and data samples that equaled 100 for each class. When it was a lower hyperparameter of 1e-5, it gave the same accuracy but a signficantly lower loss of 4.05. This also makes sense because the lower the training rate with the Adams optimizer, the lower the risk is associated with the calculation. As a result, the loss was signficantly lower. Therefore the results make sense from a theoretical perspective.
-</p>
 <h3>Links</h3>
 <ul>
-<li><a href="https://github.com/santosh500/APL_PythonDL_2018/tree/master/Lab5/Source/">Source Code</a></li>
-<li><a href="https://github.com/santosh500/APL_PythonDL_2018/tree/master/Lab5/Documentation">Documentation</a></li>
+<li><a href="https://github.com/santosh500/APL_PythonDL_2018/tree/master/DL_ICP7/SourceCode/">Source Code</a></li>
+<li><a href="https://github.com/santosh500/APL_PythonDL_2018/tree/master/DL_ICP7/Documentation">Documentation</a></li>
 </ul>
 <br>
 <h3>References</h3>
-<p><b>Tensorflow Documentation: </b>I referred to Tensorflow Documentation to assist in doing the project. <a href="https://www.tensorflow.org/programmers_guide/">https://www.tensorflow.org/programmers_guide/</a><p>
-<p><b>Standford University Notes and Tutorial for Logistic Regression: </b>I referred to this documentation in order to do many of the features for this lab. I used the same template and similar procedures.<a href="https://web.stanford.edu/class/cs20si/2017/lectures/notes_03.pdf
-">https://web.stanford.edu/class/cs20si/2017/lectures/notes_03.pdf
-</a><p>
-<p><b>Multinomial Logistic Regression with Tensorflow: </b>I referred to this YouTube video in order to do many of the features for this lab. I used the same template and similar procedures. It had good ideas on incorporating the hyperparameter for loss. <a href="https://www.youtube.com/watch?v=2JiXktBn_2M&t=462s
-">https://www.youtube.com/watch?v=2JiXktBn_2M&t=462s
-</a><p>
-<p><b>DL Lecture 4 Source Code (DeepLearning_Lesson2_SouceCode): </b>I referred to Lecture 4 Source code for CNN in order to find out a structured procedure for Text Classification. <b>I reused this code</b>.
+<p><b>Gym Tutorial: </b>I referred to this tutorial, as well as incorporated this code and practices in my in-class problem.<b>I reused this code</b>. <a href="https://gym.openai.com/docs/">https://gym.openai.com/docs/</a><p>
+<p><b>Deep Learning Keras and Gym Tutorial: </b>I referred to this tutorial, as well as incorporated ideas and practices in my in-class problem.<a href="https://keon.io/deep-q-learning/">https://keon.io/deep-q-learning/</a><p>
+<p><b>DL Lecture 7 Source Code (DeepLearning_Lesson7_SouceCode): </b>I referred to Lecture 7 Source code to learn how DNQ and Reinformcement Learning is utilized. <b>I reused this code</b>.
 <p>
-<p><b>Machine Learning Theory: </b>I referred to this site in order to learn more about theory for machine learning and Gradient Descent optimizer. This reference is used in my Evaluation and Discussion. <a href="http://ml-cheatsheet.readthedocs.io/en/latest/gradient_descent.html
-">http://ml-cheatsheet.readthedocs.io/en/latest/gradient_descent.html
-</a><p>
-<p><b>Lamda L2 parameter Theory: </b>I referred to this site in order to learn more about labmda and how it influenced my study of CNN networks in the code. This reference is used in my Evaluation and Discussion. <a href="https://stackoverflow.com/questions/12182063/how-to-calculate-the-regularization-parameter-in-linear-regression">https://stackoverflow.com/questions/12182063/how-to-calculate-the-regularization-parameter-in-linear-regression
-</a><p>
-<p><b>Adam Optimizer Theory: </b>I referred to this site in order to learn more about Adam Optomizer and Stochastic gradient theory. This reference is used in my Evaluation and Discussion, as well as the image/equation. <a href="https://machinelearningmastery.com/adam-optimization-algorithm-for-deep-learning/
-">https://machinelearningmastery.com/adam-optimization-algorithm-for-deep-learning/
-</a><p>
-<p><b>Adam Optimizer Theory: </b>I referred to this site in order to learn more about Adam Optomizer and Stochastic gradient theory. This reference is used in my Evaluation and Discussion, as well as the image/equation. <a href="http://ruder.io/optimizing-gradient-descent/">http://ruder.io/optimizing-gradient-descent/
-</a><p>
-<p><b>Restaurant reviews dataset</b>  This was from Kaggle and organized by Yandex School of Data Analysis at Imperial College London. The format is the number followed by the review. <a href="https://www.kaggle.com/c/restaurant-reviews/data">https://www.kaggle.com/c/restaurant-reviews/data</a></p>
+
+
