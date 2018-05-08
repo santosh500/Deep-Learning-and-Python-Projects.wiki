@@ -5,30 +5,32 @@
 <p>by Paul Charles</p>
 <br>
 <h3>Introduction</h3>
-<p>This lab deals with working with understanding the concepts of Convolutional Neural Networks (CNN) with the example of Text Classification. This lab was conducted by utilizing the DL Lecture 4 source code to train a neural network to classify Restaurant reviews into five classes, which are based on the number of "stars" that user gave them. As a result, it is divided into five different classes based on stars. The model was evaluated based on hyperparameter change such as learning rate in Adam Optimizer as well as the Lamda L2 parameter. This was executed in Tensorflow</p>
+<p>This lab deals with working with understanding the differences of Convolutional Neural Networks (CNN), LSTM, and RNN networks with the example of Text Classification. This lab was conducted by utilizing the DL Lecture 4 and DL Lecture 5 source code to train a neural network to classify Restaurant reviews of only five star ratings, which are based on the number of "stars" that user gave them. As a result, I used a text classification for the five star reviews. This was executed in Tensorflow</p>
 <br>
 <h3>Objective</h3>
 <ul>
 <li>Learn Tensorflow and the intermediate features of it</li>
 <li>Implement CNN with text classification</li>
-<li>Analyze and evaluate the changes in hyperparameters and the results for loss and accuracy</li>
+<li>Implement RNN with text classification</li>
+<li>Implement LSTM with text classification</li>
+<li>Analyze and evaluate the differences in performance between each neural network.</li>
 </ul>
 <br>
 <h3>Approaches/Methods</h3>
 <ul>
-<li>Load the data for each class, which is found in the data folder</li>
-<li>Set hyperparameters such as embedding dimension, filter size, and dropout keep probability</li>
+<li>Load the data for the five star rating information, which is found in the data folder for CNN. As for RNN and LSTM it is just a general file</li>
+<li>Set up the datahelper for CNN. As for LSTM/RNN the code is the same but with one line difference based on the procedure. </li>
 <li>Set training parameters such as epochs, checkpoints, etc.</li>
 <li>Use Adam optimizer to construct the model</li>
 <li>Use placeholder, variables, and session from Tensorflow</li>
-<li>Organize and split the traning data (data_helper.py)</li>
-<li>Run CNN, which incorporates placeholders for input and output, an embedding layer, and the convolution and maxpool layer for each batch.</li>
-<li>Obtain summaries for loss and accuracy</li>
-<li>Calculate Mean cross-entropy loss and accuracy</li>
+<li>Run each program: CNN, LSTM, and RNN.</li>
+<li>Obtain summaries for loss and accuracy for comparison</li>
 </ul> 
 <br>
 <h3>Workflow</h3>
-<p><b>Loading Datar</b></p>
+<p><b>Loading Data</b></p>
+<p><b>Run Code</b></p>
+<p><b>Compare results based on Accuracy and Loss</b></p>
 <code>
 #From DL Lecture 4 source code
 # Data loading params
@@ -93,7 +95,7 @@ tf.flags.DEFINE_string("one_data_file", "./data/rt-polaritydata/oneRating.txt", 
 </p>
 </br>
 <br>
-<h3>Parameters</h3>
+<h3>Parameters for CNN</h3>
 <ul>
 <li><b>Learning Rate: </b>This shows the depth of each step in the gradient descent optimizer. Larger rates mean it will be quicker but could be inaccurate. Smaller rates mean it will be slower, but will definitely find the minimum curve.</li>
 <li><b>L2 regularization lambda: </b>Used to reduce overfitting and variance</li>
@@ -105,7 +107,7 @@ tf.flags.DEFINE_string("one_data_file", "./data/rt-polaritydata/oneRating.txt", 
 </br>
 <h3>Evaluation & Discussion</h3>
 <ul>
-<p>This project deals with optimizing the function by using a learning rate of 1e-3 for the Adam's optimizer and a hyperParameter of 1e-5 for the other situation. The way in which the convolutional neural network works for our model is through word embedding. In this situaiton the text is translated to numbers. The neural network moves forward through the nodes in a feedforward manner. Therefore the CNN learns the relationships as the network moves forward and that trains the network. As can be seen in the figure below (see references), the Stochastic graident descent is good for performing updates with varied data. It is highly efficient with large amounts of data. This is used with the Adams optimizer. </p>
+<p>This project deals with understanding the performance of the various neural networks of CNN, LSTM, and RNN. Based on the results, it looked like CNN gave the most ideal results with 84hyperParameter of 1e-5 for the other situation. The way in which the convolutional neural network works for our model is through word embedding. In this situaiton the text is translated to numbers. The neural network moves forward through the nodes in a feedforward manner. Therefore the CNN learns the relationships as the network moves forward and that trains the network. As can be seen in the figure below (see references), the Stochastic graident descent is good for performing updates with varied data. It is highly efficient with large amounts of data. This is used with the Adams optimizer. </p>
 <br>
 <img src="https://github.com/santosh500/APL_PythonDL_2018/blob/master/Lab5/Documentation/imageSchochastic.PNG"></img>
 <br>
