@@ -139,7 +139,7 @@ optimizer = tf.train.RMSPropOptimizer(learning_rate=learning_rate).minimize(cost
 <br>
 <h3>Conclusion</h3>
 <p>
-The main results, although very unreasonable, did however make sense. It made sense from a theoretical perspective that CNN would perform better than RNN and LSTM. It also made sense that LSTM would be slightly better in performance then RNN, in which it did. As a result, this does hint to some success of the lab. However, the RNN and LSTM numerical performance was extremely low and that hints to some issues with my procedure. Regardless, I would have to agree that this was a good learning experience because I was able to note the difference between the three different neural networks and do a comparison analysis. It was good to understand this from a practical perspective. However, I felt I could learn and understand the theory more in the future. Overall, however, it was a successful project.
+The main results, although some were unreasonable, did make sense. It made sense from a theoretical perspective that CNN would perform better than RNN and LSTM. It also made sense that LSTM would be slightly better in performance then RNN, in which it did. As a result, this does hint to some success of the lab. However, the RNN and LSTM numerical performance was extremely low and that hints to some issues with my procedure. Regardless, I would have to agree that this was a good learning experience because I was able to note the difference between the three different neural networks and do a comparison analysis. It was good to understand this from a practical perspective. However, I felt I could learn and understand the theory more in the future. Overall, however, it was a successful project.
 </p>
 <h3>Links</h3>
 <ul>
