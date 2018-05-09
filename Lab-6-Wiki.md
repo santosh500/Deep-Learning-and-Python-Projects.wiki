@@ -5,14 +5,14 @@
 <p>by Paul Charles</p>
 <br>
 <h3>Introduction</h3>
-<p>This lab deals with working with understanding the differences of Convolutional Neural Networks (CNN), LSTM, and RNN networks with the example of Text Classification. This lab was conducted by utilizing the DL Lecture 4 and DL Lecture 5 source code to train a neural network to classify Restaurant reviews of only five star ratings, which are based on the number of "stars" that user gave them. I therefore reused the code from DL Lecture 4 and DL Lecture 5, and added my input in order to learn and implement the three different neural networks. As a result, I used a text classification for the five star reviews. This was executed in Tensorflow</p>
+<p>This lab deals with working and understanding the differences of Convolutional Neural Networks (CNN), LSTM, and RNN networks with the example of Text Classification. This lab was conducted by utilizing the DL Lecture 4 and DL Lecture 5 source code to train a neural network to classify Restaurant reviews of only five star ratings, which are based on the number of "stars" that user gave them. I therefore reused the code from DL Lecture 4 and DL Lecture 5, and added my input in order to learn and implement the three different neural networks (see references). As a result, I used a text classification for the five star reviews. This was executed in Tensorflow</p>
 <br>
 <h3>Objective</h3>
 <ul>
 <li>Learn Tensorflow and the intermediate features of it</li>
-<li>Implement CNN with text classification</li>
-<li>Implement RNN with text classification</li>
-<li>Implement LSTM with text classification</li>
+<li>Implement CNN with text classification and learn the theory and trends</li>
+<li>Implement RNN with text classification and learn the theory and trends</li>
+<li>Implement LSTM with text classification and learn the theory and trends</li>
 <li>Analyze and evaluate the differences in performance between each neural network.</li>
 </ul>
 <br>
@@ -139,7 +139,7 @@ optimizer = tf.train.RMSPropOptimizer(learning_rate=learning_rate).minimize(cost
 <br>
 <h3>Conclusion</h3>
 <p>
-The main results, although very unreasonable, did however make sense. It made sense from a theoretical perspective that CNN would perform better than RNN and LSTM. It also made sense that LSTM would be slightly better in performance then RNN, in which it did. As a result, this does hint to some success of the lab. However, the RNN and LSTM numerical performance was extremely low and that hints to some issues with my procedure. Regardless, I would have to agree that this was a good learning experience because I was able to note the difference between the three different neural networks and do a comparison analysis. It was good to understand this from a practical perspective. However, I felt I could learn and understand the theory more. Overall, however, it was a good project.
+The main results, although very unreasonable, did however make sense. It made sense from a theoretical perspective that CNN would perform better than RNN and LSTM. It also made sense that LSTM would be slightly better in performance then RNN, in which it did. As a result, this does hint to some success of the lab. However, the RNN and LSTM numerical performance was extremely low and that hints to some issues with my procedure. Regardless, I would have to agree that this was a good learning experience because I was able to note the difference between the three different neural networks and do a comparison analysis. It was good to understand this from a practical perspective. However, I felt I could learn and understand the theory more in the future. Overall, however, it was a successful project.
 </p>
 <h3>Links</h3>
 <ul>
