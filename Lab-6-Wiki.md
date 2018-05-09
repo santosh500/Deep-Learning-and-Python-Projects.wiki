@@ -5,11 +5,11 @@
 <p>by Paul Charles</p>
 <br>
 <h3>Introduction</h3>
-<p>This lab deals with working and understanding the differences of Convolutional Neural Networks (CNN), LSTM, and RNN networks with the example of Text Classification. This lab was conducted by utilizing the DL Lecture 4 and DL Lecture 5 source code to train a neural network to classify Restaurant reviews of only five star ratings, which are based on the number of "stars" that user gave them. I therefore reused the code from DL Lecture 4 and DL Lecture 5, and added my input in order to learn and implement the three different neural networks (see references). As a result, I used a text classification for the five star reviews. This was executed in Tensorflow</p>
+<p>This lab deals with working and understanding the differences of Convolutional Neural Networks (CNN), LSTM, and RNN networks with the example of Text Classification. This lab was conducted by utilizing the DL Lecture 4 and DL Lecture 5 source code to train a neural network to classify Restaurant reviews of only five star ratings, which are based on the number of "stars" that user gave them. I therefore reused the code from DL Lecture 4 and DL Lecture 5, and added my input in order to learn and implement the three different neural networks (see References). As a result, I used a text classification for the five star reviews. This was executed in Tensorflow</p>
 <br>
 <h3>Objective</h3>
 <ul>
-<li>Learn Tensorflow and the intermediate features of it</li>
+<li>Learn Tensorflow and the advanced features of it</li>
 <li>Implement CNN with text classification and learn the theory and trends</li>
 <li>Implement RNN with text classification and learn the theory and trends</li>
 <li>Implement LSTM with text classification and learn the theory and trends</li>
@@ -18,8 +18,8 @@
 <br>
 <h3>Approaches/Methods</h3>
 <ul>
-<li>Load the data for the five star rating information, which is found in the data folder for CNN. As for RNN and LSTM it is just a general file</li>
-<li>Set up the datahelper for CNN. As for LSTM/RNN the code is the same but with one line difference based on the procedure. </li>
+<li>Load the data for the five-star rating information, which is found in the data folder for CNN. As for RNN and LSTM it is just a general yext file (dataset.txt).</li>
+<li>Set up the datahelper for CNN. As for LSTM/RNN the code is the same but with one line code difference based on the procedure. </li>
 <li>Set training parameters such as epochs, checkpoints, etc.</li>
 <li>Use Adam optimizer to construct the model for CNN</li>
 <li>USE RMS Prop Optimizer for LSTM/RNN</li>
@@ -134,7 +134,7 @@ optimizer = tf.train.RMSPropOptimizer(learning_rate=learning_rate).minimize(cost
 </br>
 <h3>Evaluation & Discussion</h3>
 <ul>
-<p>This project deals with understanding the performance of the various neural networks of CNN, LSTM, and RNN. Based on the results, it looked like CNN gave the most ideal results with 0.846 and . On the other hand, LSTM gave 0.05 for accuracy and a loss of 7.64. The RNN network gave an accuracy of 0.047 and a loss of 7.23. The results for CNN made sense because it provided 0.84, which is reasonable. However, the accuracy for RNN and LSTM were unreasonably low. As a result, it was assumed that their could be a flaw in the procedure. One idea that I would assume is that a larger dataset would give better results. Neural networks train better with more data. As a result, that would be more useful. I would agree, however, that it made sense that it made sense that CNN would perform better than RNN/LSTM. The reason for this is due to the fact that CNN tends to be a better suit for text classification because of the maxpooling later of identifying trends in words. However, the extremely large difference in performance is greatly questionable, as mentioned before. It also made sense that LSTM would perform better than RNN, which it did. The reason for this is due to the fact that LSTM is better at retaining and memorizing information than normal RNN. As a result, this hints to the slightly better success of LSTM over RNN. </p>
+<p>This project deals with understanding the performance of the various neural networks of CNN, LSTM, and RNN. Based on the results, it looked like CNN gave the most ideal results with 0.846. On the other hand, LSTM gave 0.05 for accuracy and a loss of 7.64. The RNN network gave an accuracy of 0.047 and a loss of 7.23. The results for CNN made sense because it provided 0.84, which is reasonable. However, the accuracy for RNN and LSTM were unreasonably low. As a result, it was assumed that there could be a flaw in the procedure. One idea that I would assume is that a larger dataset would give better results. Neural networks train better with more data. As a result, that would be more useful. I would agree, however, that it made sense that it made sense that CNN would perform better than RNN/LSTM. The reason for this is due to the fact that CNN tends to be a better suit for text classification because of the convolution layer of sorting out the importance of words as well as maxpooling later of identifying trends in words. However, the extremely large difference in performance is greatly questionable, as mentioned before. It also made sense that LSTM would perform better than RNN, which it did. The reason for this is due to the fact that LSTM is better at retaining and memorizing information than normal RNN from the hidden state to the cell state. As a result, this hints to the slightly better success of LSTM over RNN. </p>
 </p>
 <br>
 <h3>Conclusion</h3>
