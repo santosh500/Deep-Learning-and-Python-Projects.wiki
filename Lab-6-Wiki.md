@@ -126,7 +126,10 @@ optimizer = tf.train.RMSPropOptimizer(learning_rate=learning_rate).minimize(cost
 <li><b>Dropout keep probability: </b>This is a parameter to analyze the dropout rate of nodes.</li>
 <li><b>Label Parameters: </b>This is a constant value of 10 because the number of digits are 10, which are the possible labels.</li>
 <li><b>Loss: </b>This is how well the function performs at predicting outputs. It changes with the optimizer and is adjusted with optimization.</li>
-<li><b>Adam Optimizer/RMP Prop Optimizer: </b>This to find the lowest point or minima to create the best optimizer but lowering the loss to a minimum. Uses stochastic gradient procedure in which the learning rate does not change. Adam optimizer was used for CNN. RMS Prop Optimizer is used for RNN/LSTM.</li>
+<li><b>Adam Optimizer/RMP Prop Optimizer: </b>This to find the lowest point or minima to create the best optimizer but lowering the loss to a minimum. Adam Optimizer uses stochastic gradient procedure in which the learning rate does not change. Adam optimizer was used for CNN. RMS Prop Optimizer is used for RNN/LSTM.</li>
+<li><b>Training Iteration: </b>This was used for LSTM/RNN that is the number of training iterations. It effects how much the process is trained and split into sections</li>
+<li><b>Display Step: </b>This was used for LSTM/RNN that is the increment for each part of the process. Increasing this will lead to better accuracy depending on other hyperparameter settings.</li>
+<li><b>Hidden Units: </b>This was used for LSTM/RNN that is the number of hidden laters. The hidden unit is what LSTM/RNN uses to temporarily memorize and store the changes.</li>
 </ul>
 </br>
 <h3>Evaluation & Discussion</h3>
