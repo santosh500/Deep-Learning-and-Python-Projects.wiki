@@ -5,7 +5,7 @@
 <p>by Paul Charles</p>
 <br>
 <h3>Introduction</h3>
-<p>This lab deals with working with understanding the differences of Convolutional Neural Networks (CNN), LSTM, and RNN networks with the example of Text Classification. This lab was conducted by utilizing the DL Lecture 4 and DL Lecture 5 source code to train a neural network to classify Restaurant reviews of only five star ratings, which are based on the number of "stars" that user gave them. As a result, I used a text classification for the five star reviews. This was executed in Tensorflow</p>
+<p>This lab deals with working with understanding the differences of Convolutional Neural Networks (CNN), LSTM, and RNN networks with the example of Text Classification. This lab was conducted by utilizing the DL Lecture 4 and DL Lecture 5 source code to train a neural network to classify Restaurant reviews of only five star ratings, which are based on the number of "stars" that user gave them. I therefore reused the code from DL Lecture 4 and DL Lecture 5, and added my input in order to learn and implement the three different neural networks. As a result, I used a text classification for the five star reviews. This was executed in Tensorflow</p>
 <br>
 <h3>Objective</h3>
 <ul>
@@ -149,22 +149,20 @@ The main results, although very unreasonable, did however make sense. It made se
 <br>
 <h3>References</h3>
 <p><b>Tensorflow Documentation: </b>I referred to Tensorflow Documentation to assist in doing the project. <a href="https://www.tensorflow.org/programmers_guide/">https://www.tensorflow.org/programmers_guide/</a><p>
-<p><b>Standford University Notes and Tutorial for Logistic Regression: </b>I referred to this documentation in order to do many of the features for this lab. I used the same template and similar procedures.<a href="https://web.stanford.edu/class/cs20si/2017/lectures/notes_03.pdf
-">https://web.stanford.edu/class/cs20si/2017/lectures/notes_03.pdf
-</a><p>
-<p><b>Multinomial Logistic Regression with Tensorflow: </b>I referred to this YouTube video in order to do many of the features for this lab. I used the same template and similar procedures. It had good ideas on incorporating the hyperparameter for loss. <a href="https://www.youtube.com/watch?v=2JiXktBn_2M&t=462s
-">https://www.youtube.com/watch?v=2JiXktBn_2M&t=462s
-</a><p>
-<p><b>DL Lecture 4 Source Code (DeepLearning_Lesson2_SouceCode): </b>I referred to Lecture 4 Source code for CNN in order to find out a structured procedure for Text Classification. <b>I reused this code</b>.
+<p><b>DL Lecture 4 Source Code (DeepLearning_Lesson4_SouceCode): </b>I referred to Lecture 4 Source code for CNN in order to find out a structured procedure for Text Classification. <b>I reused this code.</b>.
+<p>
+<p><b>DL Lecture 5 Source Code (DeepLearning_Lesson5_SouceCode): </b>I referred to Lecture 5 Source code for RNN/LSTM in order to find out a structured procedure for Text Classification. <b>I reused this code.</b>.
 <p>
 <p><b>Machine Learning Theory: </b>I referred to this site in order to learn more about theory for machine learning and Gradient Descent optimizer. This reference is used in my Evaluation and Discussion. <a href="http://ml-cheatsheet.readthedocs.io/en/latest/gradient_descent.html
 ">http://ml-cheatsheet.readthedocs.io/en/latest/gradient_descent.html
 </a><p>
+<p><b>DL Lecture 5 Slides Presentation (DeepLearning_Lesson5 pptx): </b>I referred to Lecture 5 presentation for theory on  RNN/LSTM in order to find out good information and theory for LSTM and cell state and hidden state process. <b>I reused this code.</b>.
+<p>
 <p><b>Lamda L2 parameter Theory: </b>I referred to this site in order to learn more about labmda and how it influenced my study of CNN networks in the code. This reference is used in my Evaluation and Discussion. <a href="https://stackoverflow.com/questions/12182063/how-to-calculate-the-regularization-parameter-in-linear-regression">https://stackoverflow.com/questions/12182063/how-to-calculate-the-regularization-parameter-in-linear-regression
 </a><p>
 <p><b>Adam Optimizer Theory: </b>I referred to this site in order to learn more about Adam Optomizer and Stochastic gradient theory. This reference is used in my Evaluation and Discussion, as well as the image/equation. <a href="https://machinelearningmastery.com/adam-optimization-algorithm-for-deep-learning/
 ">https://machinelearningmastery.com/adam-optimization-algorithm-for-deep-learning/
 </a><p>
-<p><b>Adam Optimizer Theory: </b>I referred to this site in order to learn more about Adam Optomizer and Stochastic gradient theory. This reference is used in my Evaluation and Discussion, as well as the image/equation. <a href="http://ruder.io/optimizing-gradient-descent/">http://ruder.io/optimizing-gradient-descent/
+<p><b>RMS Optimizer Theory: </b>I referred to this site in order to learn more about RMS Optomizer which was used for LSTM/RNN. <a href="https://keras.io/optimizers/">https://keras.io/optimizers/
 </a><p>
 <p><b>Restaurant reviews dataset</b>  This was from Kaggle and organized by Yandex School of Data Analysis at Imperial College London. The format is the number followed by the review. <a href="https://www.kaggle.com/c/restaurant-reviews/data">https://www.kaggle.com/c/restaurant-reviews/data</a></p>
