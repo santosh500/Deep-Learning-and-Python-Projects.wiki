@@ -22,6 +22,7 @@
 <li>Set up the datahelper for CNN. As for LSTM/RNN the code is the same but with one line difference based on the procedure. </li>
 <li>Set training parameters such as epochs, checkpoints, etc.</li>
 <li>Use Adam optimizer to construct the model for CNN</li>
+<li>USE RMS Prop Optimizer for LSTM/RNN</li>
 <li>Use placeholder, variables, and session from Tensorflow</li>
 <li>Run each program: CNN, LSTM, and RNN.</li>
 <li>Obtain summaries for loss and accuracy for comparison.</li>
@@ -125,7 +126,7 @@ optimizer = tf.train.RMSPropOptimizer(learning_rate=learning_rate).minimize(cost
 <li><b>Dropout keep probability: </b>This is a parameter to analyze the dropout rate of nodes.</li>
 <li><b>Label Parameters: </b>This is a constant value of 10 because the number of digits are 10, which are the possible labels.</li>
 <li><b>Loss: </b>This is how well the function performs at predicting outputs. It changes with the optimizer and is adjusted with optimization.</li>
-<li><b>Adam Optimizer: </b>This to find the lowest point or minima to create the best optimizer but lowering the loss to a minimum. Uses stochastic gradient procedure in which the learning rate does not change.</li>
+<li><b>Adam Optimizer/RMP Prop Optimizer: </b>This to find the lowest point or minima to create the best optimizer but lowering the loss to a minimum. Uses stochastic gradient procedure in which the learning rate does not change. Adam optimizer was used for CNN. RMS Prop Optimizer is used for RNN/LSTM.</li>
 </ul>
 </br>
 <h3>Evaluation & Discussion</h3>
