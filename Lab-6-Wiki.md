@@ -21,10 +21,10 @@
 <li>Load the data for the five star rating information, which is found in the data folder for CNN. As for RNN and LSTM it is just a general file</li>
 <li>Set up the datahelper for CNN. As for LSTM/RNN the code is the same but with one line difference based on the procedure. </li>
 <li>Set training parameters such as epochs, checkpoints, etc.</li>
-<li>Use Adam optimizer to construct the model</li>
+<li>Use Adam optimizer to construct the model for CNN</li>
 <li>Use placeholder, variables, and session from Tensorflow</li>
 <li>Run each program: CNN, LSTM, and RNN.</li>
-<li>Obtain summaries for loss and accuracy for comparison</li>
+<li>Obtain summaries for loss and accuracy for comparison.</li>
 </ul> 
 <br>
 <h3>Workflow</h3>
@@ -32,18 +32,16 @@
 <p><b>Run Code</b></p>
 <p><b>Compare results based on Accuracy and Loss</b></p>
 <code>
+#CNN used
 #From DL Lecture 4 source code
 # Data loading params
 tf.flags.DEFINE_float("dev_sample_percentage", .1, "Percentage of the training data to use for validation")
 tf.flags.DEFINE_string("five_data_file", "./data/rt-polaritydata/fiveRating.txt", "Data source for the five data.")
-tf.flags.DEFINE_string("four_data_file", "./data/rt-polaritydata/fourRating.txt", "Data source for the four data.")
-tf.flags.DEFINE_string("three_data_file", "./data/rt-polaritydata/threeRating.txt", "Data source for the three data.")
-tf.flags.DEFINE_string("two_data_file", "./data/rt-polaritydata/twoRating.txt", "Data source for the two data.")
-tf.flags.DEFINE_string("one_data_file", "./data/rt-polaritydata/oneRating.txt", "Data source for the one data.")
 </code>
 <br>
 <p><b>Adam Optimizer</b></p>
 <code>
+#CNN used
 #From DL Lecture 4 source code
  # Define Training procedure
  # Utilize the Adam optimizer to help train the model
@@ -53,7 +51,7 @@ tf.flags.DEFINE_string("one_data_file", "./data/rt-polaritydata/oneRating.txt", 
         train_op = optimizer.apply_gradients(grads_and_vars, global_step=global_step)
 </code>
 <br>
-<p><b>Embedding Layer</b></p>
+<p><b>Embedding Layer CNN</b></p>
 <code>
 #From DL Lecture 4 source code
  # Embedding layer
@@ -63,6 +61,31 @@ tf.flags.DEFINE_string("one_data_file", "./data/rt-polaritydata/oneRating.txt", 
                 name="W")
             self.embedded_chars = tf.nn.embedding_lookup(self.W, self.input_x)
             self.embedded_chars_expanded = tf.expand_dims(self.embedded_chars, -1)
+</code>
+<p><b>Bias and Weights</b></p>
+<code>
+# RNN output node weights and biases
+weights = {
+    'out': tf.Variable(tf.random_normal([n_hidden, vocab_size]))
+}
+biases = {
+    'out': tf.Variable(tf.random_normal([vocab_size]))
+}
+</code>
+<p><b>RNN and LSTM Code Difference</b></p>
+<code>
+#Code referenced from Deep Learning Lecture 5 Source Code
+#LSTM
+rnn_cell = rnn.MultiRNNCell([rnn.BasicLSTMCell(n_hidden),rnn.BasicLSTMCell(n_hidden)])
+#RNN
+rnn_cell = rnn.BasicLSTMCell(n_hidden)
+</code>
+<p><b>RNN and LSTM Code Optimizer</b></p>
+<code>
+#Code referenced from Deep Learning Lecture 5 Source Code
+# Loss and optimizer
+cost = tf.reduce_mean(tf.nn.softmax_cross_entropy_with_logits(logits=pred, labels=y))
+optimizer = tf.train.RMSPropOptimizer(learning_rate=learning_rate).minimize(cost)
 </code>
 <br>
 
