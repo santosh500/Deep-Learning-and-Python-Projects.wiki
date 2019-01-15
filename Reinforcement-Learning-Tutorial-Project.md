@@ -1,4 +1,4 @@
-<h1>DL In-Class Problem 7</h1>
+<h1>Reinforcement Learning Tutorial Project</h1>
 <hr>
 <br>
 <h3>Author</h3>
