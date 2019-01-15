@@ -1,4 +1,4 @@
-<h1>DL Lab 3</h1>
+<h1>Deep Learning Project 3</h1>
 <hr>
 <br>
 <h3>Author</h3>
