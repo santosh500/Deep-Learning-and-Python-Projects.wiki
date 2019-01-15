@@ -1,4 +1,4 @@
-<h1>DL Lab 1</h1>
+<h1>Deep Learning Project 1</h1>
 <hr>
 <br>
 <h3>Author</h3>
@@ -146,7 +146,7 @@ The main results noted was that when the hyperparameter was 0.01, it gave a bett
 <p><b>Multinomial Logistic Regression with Tensorflow: </b>I referred to this YouTube video in order to do many of the features for this lab. I used the same template and similar procedures. It had good ideas on incorporating the hyperparameter for loss. <a href="https://www.youtube.com/watch?v=2JiXktBn_2M&t=462s
 ">https://www.youtube.com/watch?v=2JiXktBn_2M&t=462s
 </a><p>
-<p><b>DL Lecture 2 Source Code (DeepLearning_Lesson2_SouceCode): </b>I referred to Lecture 8 Source code for linear regression in order to find out a structured procedure for Logistic Regression.
+<p><b>DL 2 Source Code (DeepLearning_Lesson2_SouceCode): </b>I referred to DL Source code for linear regression in order to find out a structured procedure for Logistic Regression.
 <p>
 <p><b>Machine Learning Theory: </b>I referred to this site in order to learn more about theory for machine learning and Gradient Descent optimizer. This reference is used in my Evaluation and Discussion. <a href="http://ml-cheatsheet.readthedocs.io/en/latest/gradient_descent.html
 ">http://ml-cheatsheet.readthedocs.io/en/latest/gradient_descent.html
